@@ -124,7 +124,7 @@
         tarkennus +
         '<div class="kysymys-ohjaus">' +
           '<button class="nappi haalea" id="edellinen"' + (indeksi === 0 ? " disabled" : "") + '>&larr; Edellinen</button>' +
-          '<button class="nappi" id="paljasta">' + (paljastettu ? "Piilota vastaus" : "Näytä vastaus") + '</button>' +
+          '<button class="nappi haalea korosta" id="paljasta">' + (paljastettu ? "Piilota vastaus" : "Näytä vastaus") + '</button>' +
           '<button class="nappi" id="seuraava">' + (indeksi === yhteensa - 1 ? "Yhteenveto &rarr;" : "Seuraava &rarr;") + '</button>' +
         '</div>' +
         '<a class="poistu" href="index.html">Keskeytä</a>' +
