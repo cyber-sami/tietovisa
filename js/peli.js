@@ -36,6 +36,7 @@
   var tila = "alku";     // "alku" | "kysymys" | "loppu"
   var indeksi = 0;
   var paljastettu = false;
+  var katselutila = false; // true = vastausten läpikäynti, vastaus aina näkyvissä
   var valittu = {};      // indeksi -> valittu vaihtoehto (vain korostukseen)
 
   function render() {
@@ -65,6 +66,7 @@
 
     document.getElementById("aloita").addEventListener("click", function () {
       tila = "kysymys";
+      katselutila = false;
       indeksi = 0;
       paljastettu = false;
       render();
@@ -159,6 +161,7 @@
 
     document.getElementById("alusta").addEventListener("click", function () {
       tila = "kysymys";
+      katselutila = true;
       indeksi = 0;
       paljastettu = true;
       render();
@@ -168,7 +171,7 @@
   function edellinen() {
     if (indeksi > 0) {
       indeksi--;
-      paljastettu = false;
+      paljastettu = katselutila;
       render();
     }
   }
@@ -176,7 +179,7 @@
   function seuraava() {
     if (indeksi < kysymykset.length - 1) {
       indeksi++;
-      paljastettu = false;
+      paljastettu = katselutila;
       render();
     } else {
       tila = "loppu";
