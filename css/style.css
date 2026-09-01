@@ -1,0 +1,383 @@
+/* ===== Tietovisa – tyylit ===== */
+
+:root {
+  --tausta: #0e1424;
+  --tausta-2: #161f36;
+  --reuna: #2a3552;
+  --teksti: #eef2fb;
+  --himmea: #9fb0d0;
+  --korostus: #4da3ff;
+  --korostus-2: #7c5cff;
+  --oikein: #2fbf71;
+  --vaarin: #e5484d;
+  --bonus: #f5a524;
+  --varjo: 0 10px 40px rgba(0, 0, 0, 0.35);
+  --pyoristys: 16px;
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--tausta);
+  color: var(--teksti);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--korostus); }
+
+kbd {
+  background: var(--tausta-2);
+  border: 1px solid var(--reuna);
+  border-radius: 6px;
+  padding: 1px 6px;
+  font-size: 0.85em;
+}
+
+code {
+  background: var(--tausta-2);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+/* ===== Napit ===== */
+
+.nappi {
+  display: inline-block;
+  border: 1px solid transparent;
+  background: var(--korostus);
+  color: #06122a;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.7em 1.3em;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.06s ease, filter 0.15s ease;
+}
+.nappi:hover { filter: brightness(1.08); }
+.nappi:active { transform: translateY(1px); }
+.nappi:disabled { opacity: 0.4; cursor: not-allowed; }
+.nappi.iso { font-size: 1.4rem; padding: 0.8em 1.8em; margin: 0.6em 0; }
+.nappi.haalea {
+  background: transparent;
+  color: var(--teksti);
+  border-color: var(--reuna);
+}
+
+/* ===== Etusivu ===== */
+
+.kuori {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 4rem) 1.25rem 3rem;
+}
+
+.otsikko h1 {
+  font-size: clamp(2.4rem, 7vw, 4rem);
+  margin: 0 0 0.2em;
+  letter-spacing: -0.02em;
+}
+.johdanto { color: var(--himmea); font-size: 1.15rem; margin-top: 0; }
+
+.pelilista {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.pelikortti {
+  background: var(--tausta-2);
+  border: 1px solid var(--reuna);
+  border-radius: var(--pyoristys);
+  overflow: hidden;
+  transition: border-color 0.15s ease, transform 0.1s ease;
+}
+.pelikortti:hover { border-color: var(--korostus); transform: translateY(-2px); }
+
+.pelikortti-linkki {
+  display: block;
+  padding: 1.4rem 1.5rem 1.1rem;
+  text-decoration: none;
+  color: inherit;
+}
+.pelikortti-nimi { display: block; font-size: 1.5rem; font-weight: 700; }
+.pelikortti-kuvaus { display: block; color: var(--himmea); margin: 0.3em 0 0.6em; }
+.pelikortti-maara { display: block; font-size: 0.9rem; color: var(--korostus); font-weight: 600; }
+
+.pelikortti-toiminnot {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.8rem 1.5rem;
+  border-top: 1px solid var(--reuna);
+  background: rgba(0, 0, 0, 0.15);
+  font-size: 0.95rem;
+}
+.pelikortti-toiminnot a { text-decoration: none; font-weight: 600; }
+.pelikortti-toiminnot a:hover { text-decoration: underline; }
+
+.footer { margin-top: 2.5rem; color: var(--himmea); font-size: 0.95rem; }
+
+/* ===== Peli ===== */
+
+.nayttamo {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+
+.kortti {
+  background: var(--tausta-2);
+  border: 1px solid var(--reuna);
+  border-radius: 24px;
+  padding: clamp(2rem, 5vw, 3.5rem);
+  max-width: 760px;
+  width: 100%;
+  box-shadow: var(--varjo);
+}
+.keskita { text-align: center; }
+
+.ylatunniste {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.8rem;
+  color: var(--himmea);
+  margin: 0 0 0.5em;
+}
+
+.alkukortti h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 0.1em 0 0.3em; }
+.alku-kuvaus { color: var(--himmea); font-size: 1.15rem; }
+.alku-maara { font-weight: 700; color: var(--korostus); }
+.alku-siemen { color: var(--himmea); font-size: 0.95rem; }
+.alku-vinkit { color: var(--himmea); font-size: 0.95rem; margin-top: 1.2em; }
+.alku-ohjaus { color: var(--himmea); font-size: 0.85rem; margin-top: 0.4em; }
+
+/* Kysymysnäkymä – iso ja luettava kauas */
+.kysymysnakyma {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.edistyma {
+  height: 8px;
+  background: var(--tausta-2);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 1.8rem;
+}
+.edistyma span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--korostus), var(--korostus-2));
+  transition: width 0.3s ease;
+}
+
+.kysymys-ylapalkki {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.laskuri { font-weight: 700; color: var(--himmea); letter-spacing: 0.02em; }
+.chip {
+  background: var(--tausta-2);
+  border: 1px solid var(--reuna);
+  border-radius: 999px;
+  padding: 0.25em 0.9em;
+  font-size: 0.85rem;
+  color: var(--himmea);
+}
+.chip.bonus { color: var(--bonus); border-color: var(--bonus); }
+
+.kysymysteksti {
+  font-size: clamp(1.8rem, 4.2vw, 3rem);
+  line-height: 1.2;
+  margin: 0.2em 0 1em;
+  letter-spacing: -0.01em;
+}
+
+.vaihtoehdot { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.8rem; }
+.vaihtoehto {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--tausta-2);
+  border: 2px solid var(--reuna);
+  border-radius: 14px;
+  padding: clamp(0.9rem, 2vw, 1.3rem) clamp(1rem, 2.5vw, 1.6rem);
+  font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+  cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.vaihtoehto:hover { border-color: var(--korostus); }
+.vaihtoehto .kirjain {
+  flex: none;
+  width: 1.9em;
+  height: 1.9em;
+  display: grid;
+  place-items: center;
+  background: var(--tausta);
+  border-radius: 10px;
+  font-weight: 800;
+  border: 1px solid var(--reuna);
+}
+.vaihtoehto.valittu { border-color: var(--korostus); background: rgba(77, 163, 255, 0.12); }
+.vaihtoehto.oikein {
+  border-color: var(--oikein);
+  background: rgba(47, 191, 113, 0.16);
+}
+.vaihtoehto.oikein .kirjain { background: var(--oikein); color: #04210f; border-color: var(--oikein); }
+.vaihtoehto.vaarin {
+  border-color: var(--vaarin);
+  background: rgba(229, 72, 77, 0.14);
+}
+
+.avoin-ohje, .avoin-vastaus { font-size: clamp(1.2rem, 2.6vw, 1.6rem); }
+.avoin-vastaus.piilossa { color: var(--himmea); font-size: 1rem; }
+.avoin-vastaus strong { color: var(--oikein); }
+
+.jarjesta-lista, .jarjesta-oikea ol {
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+  padding-left: 1.6em;
+}
+.jarjesta-lista li { margin: 0.3em 0; }
+.jarjesta-oikea { margin-top: 1.2rem; padding: 1rem 1.2rem; border: 1px solid var(--oikein); border-radius: 12px; background: rgba(47, 191, 113, 0.1); }
+.jarjesta-oikea p { margin: 0 0 0.3em; font-weight: 700; color: var(--oikein); }
+
+.tarkennus {
+  margin-top: 1.4rem;
+  padding: 1rem 1.2rem;
+  background: var(--tausta-2);
+  border-left: 3px solid var(--korostus);
+  border-radius: 8px;
+  color: var(--himmea);
+  font-size: 1.05rem;
+}
+
+.kysymys-ohjaus {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+.kysymys-ohjaus .nappi { flex: 1 1 auto; min-width: 140px; text-align: center; }
+
+.poistu {
+  display: inline-block;
+  margin-top: 1.2rem;
+  color: var(--himmea);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.poistu:hover { text-decoration: underline; }
+
+.loppu-napit { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
+
+/* ===== Vastauspaperi (näyttö + tulostus) ===== */
+
+body.sivu-lomake { background: #40465a; }
+
+.lomake-tyokalut {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.lomake-tyokalut a { color: #fff; text-decoration: none; font-weight: 600; }
+.lomake-tyokalut a:hover { text-decoration: underline; }
+
+.lomake {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  background: #fff;
+  color: #111;
+  padding: 2.4rem 2.6rem;
+  border-radius: 8px;
+  font-size: 12pt;
+  line-height: 1.45;
+}
+
+.lom-otsikko h1 { font-size: 20pt; margin: 0 0 0.4rem; }
+.lom-avainmerkki {
+  font-size: 10pt;
+  background: #ffe08a;
+  border: 1px solid #caa23a;
+  padding: 1px 8px;
+  border-radius: 6px;
+  vertical-align: middle;
+}
+.lom-siemen { margin: 0; color: #555; font-size: 10pt; }
+.lom-kentat {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 0.8rem 0 0.5rem;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+.lom-tayta {
+  display: inline-block;
+  border-bottom: 1px solid #111;
+  min-width: 240px;
+  height: 1.1em;
+}
+.lom-tayta.lyhyt { min-width: 90px; }
+
+.lom-lista { padding-left: 0; margin: 1.4rem 0 0; list-style: none; counter-reset: none; }
+.lom-rivi {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #ddd;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.lom-kysymys { font-weight: 600; margin-bottom: 0.4rem; }
+.lom-nro { display: inline-block; min-width: 1.6em; }
+.lom-bonus { color: #b26a00; font-weight: 700; }
+
+.lom-vaihtoehdot { display: grid; grid-template-columns: 1fr 1fr; gap: 0.25rem 1.5rem; margin-left: 1.6em; }
+.lom-ve { display: flex; align-items: baseline; gap: 0.5em; }
+.lom-rasti {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.6em;
+  height: 1.6em;
+  border: 1.5px solid #111;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9em;
+}
+.lom-ve.oikein .lom-rasti { background: #2fbf71; border-color: #1c7a48; color: #fff; }
+.lom-ve.oikein { font-weight: 700; }
+
+.lom-viiva { border-bottom: 1px solid #111; height: 1.6em; margin: 0.3rem 1.6em 0; }
+.lom-avain { margin-left: 1.6em; font-weight: 700; color: #1c7a48; }
+
+.lom-jarjesta { list-style: none; padding-left: 1.6em; margin: 0.3rem 0 0; }
+.lom-jarjesta li { padding: 0.15rem 0; }
+.lom-numero { display: inline-block; min-width: 2.4em; font-weight: 700; }
+
+.lom-alaviite { margin-top: 1.6rem; font-size: 9.5pt; color: #555; }
+
+@media print {
+  body.sivu-lomake { background: #fff; }
+  .lomake-tyokalut { display: none; }
+  .lomake { margin: 0; padding: 0; border-radius: 0; max-width: none; }
+  .lom-rivi { border-bottom: 1px solid #bbb; }
+  a { color: #111; text-decoration: none; }
+}
+
+@media (max-width: 560px) {
+  .lom-vaihtoehdot { grid-template-columns: 1fr; }
+  .kysymys-ohjaus .nappi { flex-basis: 100%; }
+}
