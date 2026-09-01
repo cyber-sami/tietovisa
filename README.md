@@ -24,9 +24,8 @@ vastauspaperiin, ja oikeat vastaukset käydään lopuksi läpi ruudulta.
 
 ## Pelit
 
-- **Pankkivisa** – Aktia ja Suomen pankkimaailma (kiinteä)
-- **Finanssiala & sääntely** – GDPR, Basel, talletussuoja ym. (kiinteä)
-- **Sekalaista** – kevyempi kierros (kiinteä)
+- **Pankki- ja finanssivisa** – Aktia, Suomen pankkihistoria, alan sääntely ja
+  kevyempää rahatietoutta, 26 kysymystä (kiinteä)
 - **Arpapeli** – satunnaiset kysymykset, uusi setti joka kierrokselle
 
 Arpapelillä on **siemen** (4-numeroinen luku), joka näkyy aloitusruudussa.

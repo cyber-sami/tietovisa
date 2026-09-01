@@ -309,15 +309,39 @@ window.KYSYMYKSET = [
     vaihtoehdot: ["Jean Sibelius", "Elias Lönnrot", "J. V. Snellman", "Aleksis Kivi"],
     oikea: 0,
     tarkennus: "Viimeisessä markkasarjassa 100 markan setelissä oli säveltäjä Jean Sibelius."
+  },
+  {
+    id: "psd2",
+    aihe: "Sääntely",
+    tyyppi: "monivalinta",
+    kysymys: "Mitä EU:n lyhenne PSD2 tarkoittaa?",
+    vaihtoehdot: [
+      "Toinen maksupalveludirektiivi (Payment Services Directive 2)",
+      "Pankkien vakavaraisuusdirektiivi",
+      "Henkilötietojen suojadirektiivi",
+      "Sijoituspalveludirektiivi"
+    ],
+    oikea: 0,
+    tarkennus: "PSD2 avasi mm. tilitiedot kolmansille palveluntarjoajille (open banking) ja toi vahvan tunnistautumisen."
+  },
+  {
+    id: "nordea-kotipaikka",
+    aihe: "Pankkiala",
+    tyyppi: "monivalinta",
+    kysymys: "Minä vuonna Nordea siirsi konsernin kotipaikan Ruotsista Suomeen?",
+    vaihtoehdot: ["2014", "2016", "2018", "2020"],
+    oikea: 2,
+    tarkennus: "Nordean kotipaikka siirtyi Helsinkiin 1.10.2018, jolloin se tuli EKP:n pankkivalvonnan piiriin."
   }
 ];
 
 window.PELIT = [
   {
     id: "pankkivisa",
-    nimi: "Pankkivisa",
-    kuvaus: "Aktia ja Suomen pankkimaailma – historiaa ja nykypäivää.",
+    nimi: "Pankki- ja finanssivisa",
+    kuvaus: "Aktia, Suomen pankkihistoria, alan sääntely ja kevyempää rahatietoutta – kaikki yhdessä.",
     kysymykset: [
+      // Aktia & Suomen pankkimaailma
       "aktia-alkuperainen-nimi",
       "aktia-eka-tallettaja",
       "aktia-porssi",
@@ -325,39 +349,27 @@ window.PELIT = [
       "aktia-riskivaliokunta",
       "oma-sp-ongelmat",
       "asuntolaina-jarjestys",
+      "nordea-kotipaikka",
       "eka-pankkiautomaatti",
       "eka-verkkopankki",
-      "suomen-pankki-perustettu"
-    ]
-  },
-  {
-    id: "finanssiala",
-    nimi: "Finanssiala & sääntely",
-    kuvaus: "GDPR, Basel, talletussuoja ja muuta alan yleissivistystä.",
-    kysymykset: [
+      "suomen-pankki-perustettu",
+      // Finanssiala & sääntely
       "gdpr-sakko",
       "operatiiviset-tappiot",
       "vanhin-keskuspankki",
       "basel-pilarit",
+      "psd2",
       "sepa-lyhenne",
       "euro-kateinen",
       "talletussuoja",
       "iban-pituus",
-      "ekp-sijainti"
-    ]
-  },
-  {
-    id: "sekalaista",
-    nimi: "Sekalaista",
-    kuvaus: "Kevyempi kierros rahasta ja sijoittamisesta.",
-    kysymykset: [
+      "ekp-sijainti",
+      // Kevyemmät
       "jeni-maa",
       "viisisataa-seteli-vari",
       "buffett-yhtio",
       "porssi-harka",
-      "satamarkka-seteli",
-      "aktia-paakonttori",
-      "euro-kateinen"
+      "satamarkka-seteli"
     ]
   },
   {
