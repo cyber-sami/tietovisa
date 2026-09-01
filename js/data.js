@@ -113,6 +113,14 @@ window.KYSYMYKSET = [
     tarkennus: "Aktian pääkonttori on Helsingissä."
   },
   {
+    id: "aktia-riskivaliokunta",
+    aihe: "Aktia",
+    tyyppi: "avoin",
+    kysymys: "Kuka toimii Aktian hallituksen riskivaliokunnan puheenjohtajana?",
+    vastaus: "Maria Jerhamre Engström",
+    tarkennus: "Maria Jerhamre Engström on Aktian hallituksen jäsen ja riskivaliokunnan puheenjohtaja."
+  },
+  {
     id: "oma-sp-ongelmat",
     aihe: "Pankkiala",
     tyyppi: "monivalinta",
@@ -314,6 +322,7 @@ window.PELIT = [
       "aktia-eka-tallettaja",
       "aktia-porssi",
       "aktia-paakonttori",
+      "aktia-riskivaliokunta",
       "oma-sp-ongelmat",
       "asuntolaina-jarjestys",
       "eka-pankkiautomaatti",
