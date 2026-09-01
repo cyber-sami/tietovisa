@@ -15,7 +15,8 @@ käydään läpi ruudulta lopuksi.
 
 ## Periaatteet
 
-- **Ei build-vaihetta, ei riippuvuuksia, ei frameworkkeja.** Pelkkä HTML/CSS/vanilla JS (ES5-tyylinen, `var`, `function`).
+- **Ei build-vaihetta, ei frameworkkeja.** Pelkkä HTML/CSS/vanilla JS (ES5-tyylinen, `var`, `function`). Ainoa ulkoinen riippuvuus: Montserrat Google Fontsista (linkki `<head>`:ssä, degradoituu system-fonttiin).
+- **Ulkoasu:** inspiroitu Aktian juhlavuoden ilmeestä – lähes musta lämmin tausta, kevyt typografia, kultaiset aksentit ja kultainen aaltonauha (`img/aalto.svg`, taustana `body::after` tummilla sivuilla). Kaikki värit CSS-muuttujina `style.css`:n `:root`-lohkossa (`--kulta`, `--kulta-liuku`, `--tausta`…). Pidä uudet elementit samassa hengessä.
 - **Kaikki käyttöliittymäteksti suomeksi.** Muuttujat ja funktiot myös suomeksi (`ratkaisePelinKysymykset`, `haeKysymys`, `paljastettu`…).
 - Data ladataan tavallisina `<script>`-tiedostoina (ei `fetch`), jotta sivu toimii myös suoraan `file://`-avauksella.
 - Repo ja sivu ovat julkisia — **vain julkisesti saatavilla olevaa tietoa** kysymyksiin, ei mitään sisäistä.
@@ -29,7 +30,8 @@ käydään läpi ruudulta lopuksi.
 | `vastauslomake.html` + `js/vastauslomake.js` | Tulostettava vastauspaperi (`window.print()`). `?avaimet=1` = tarkistajan avain |
 | `js/data.js` | **Sisältö: kysymyspankki (`KYSYMYKSET`) + pelit (`PELIT`).** Tätä muokataan useimmiten |
 | `js/yhteinen.js` | Apufunktiot: parametrit, kysymysten haku, siemennetty arvonta (mulberry32), sekoitus |
-| `css/style.css` | Kaikki tyylit. Tumma teema ruudulle; `@media print` vastauspaperille |
+| `css/style.css` | Kaikki tyylit. Tumma kulta/musta-teema ruudulle; `@media print` pitää vastauspaperin mustavalkoisena |
+| `img/aalto.svg` | Koristeellinen kultainen aaltonauha, käytetään taustakuvana |
 | `.github/workflows/deploy.yml` | Julkaisee Pagesiin jokaisella push:lla `main`iin |
 
 ## Kysymyksen / pelin lisääminen
