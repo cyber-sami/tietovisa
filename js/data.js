@@ -388,6 +388,53 @@ window.KYSYMYKSET = [
     tarkennus: "Nordean kotipaikka siirtyi Helsinkiin 1.10.2018, jolloin se tuli EKP:n pankkivalvonnan piiriin.",
     lahde: "Wikipedia: Nordea; Nordean pörssitiedote 2018",
     lahdeUrl: "https://fi.wikipedia.org/wiki/Nordea"
+  },
+
+  /* ---------- Kuriositeetit ja yleistieto ---------- */
+
+  {
+    id: "samppanja-kuplat",
+    aihe: "Yleistieto",
+    tyyppi: "monivalinta",
+    kysymys: "Tuoreimman tutkimuksen mukaan suunnilleen kuinka monta kuplaa nousee yhdestä samppanjalasillisesta?",
+    vaihtoehdot: ["Noin 1 000", "Noin 100 000", "Noin 1 miljoona", "Noin 100 miljoonaa"],
+    oikea: 2,
+    tarkennus: "Fyysikko Gérard Liger-Belairin laskelma (2021): noin miljoona kuplaa lasillista kohti, eli karkeasti 7–8 miljoonaa pulloa kohti. Aiemmin arveltiin jopa 15–50 miljoonaa.",
+    lahde: "Liger-Belair ym. (2021), J. Phys. Chem. B – tiedeuutisointi",
+    lahdeUrl: "https://www.eurekalert.org/news-releases/918870"
+  },
+  {
+    id: "eu-korkein-vuori",
+    aihe: "Maantiede",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä on korkein vuori Euroopan unionin rajojen sisällä?",
+    vaihtoehdot: ["Matterhorn", "Mont Blanc", "Zugspitze", "Pico del Teide"],
+    oikea: 1,
+    tarkennus: "Mont Blanc (n. 4 800 m) sijaitsee Ranskan ja Italian rajalla. Sveitsi ei kuulu EU:hun, joten Alppien korkeimmat Sveitsin huiput eivät lasketa. Teide (3 715 m, Teneriffa) on Espanjan korkein.",
+    lahde: "Wikipedia: Mont Blanc",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Mont_Blanc"
+  },
+  {
+    id: "eu-suurin-kaupunki",
+    aihe: "Maantiede",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä seuraavista on pinta-alaltaan Euroopan unionin suurin kaupunki (kunta)?",
+    vaihtoehdot: ["Berliini", "Madrid", "Kiiruna", "Rovaniemi"],
+    oikea: 2,
+    tarkennus: "Kiirunan kunta Ruotsissa on noin 20 000 km² – enimmäkseen erämaata. Rovaniemi (n. 8 000 km²) on toinen kandidaatti. Kaupunkialueen (taajama) mukaan mitattuna suurin on Pariisi.",
+    lahde: "Wikipedia: Kiruna Municipality",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Kiruna_Municipality"
+  },
+  {
+    id: "suomen-korkein-tunturi",
+    aihe: "Maantiede",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä on Suomen korkein tunturi?",
+    vaihtoehdot: ["Saana", "Ylläs", "Halti", "Aakenustunturi"],
+    oikea: 2,
+    tarkennus: "Suomen korkein kohta (1 324 m) on Haltin luoteisrinteellä. Haltin varsinainen huippu (1 365 m) on Norjan puolella rajaa.",
+    lahde: "Wikipedia: Halti",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Halti"
   }
 ];
 
@@ -425,7 +472,12 @@ window.PELIT = [
       "viisisataa-seteli-vari",
       "buffett-yhtio",
       "porssi-harka",
-      "satamarkka-seteli"
+      "satamarkka-seteli",
+      // Kuriositeetit
+      "samppanja-kuplat",
+      "eu-korkein-vuori",
+      "eu-suurin-kaupunki",
+      "suomen-korkein-tunturi"
     ]
   },
   {

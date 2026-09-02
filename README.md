@@ -25,7 +25,7 @@ vastauspaperiin, ja oikeat vastaukset käydään lopuksi läpi ruudulta.
 ## Pelit
 
 - **Pankki- ja finanssivisa** – Aktia, Suomen pankkihistoria, alan sääntely ja
-  kevyempää rahatietoutta, 26 kysymystä (kiinteä)
+  kevyempää rahatietoutta, 30 kysymystä (kiinteä)
 - **Arpapeli** – satunnaiset kysymykset, uusi setti joka kierrokselle
 
 Arpapelillä on **siemen** (4-numeroinen luku), joka näkyy aloitusruudussa.

@@ -42,6 +42,7 @@
   function render() {
     if (tila === "alku") return renderAlku();
     if (tila === "loppu") return renderLoppu();
+    if (tila === "vastaukset") return renderVastaukset();
     return renderKysymys();
   }
 
@@ -154,16 +155,58 @@
         '<h1>Visa ohi! 🎉</h1>' +
         '<p>Kerätkää vastauspaperit ja käykää oikeat vastaukset läpi.</p>' +
         '<div class="loppu-napit">' +
-          '<button class="nappi" id="alusta">Katso vastaukset uudelleen</button>' +
+          '<button class="nappi" id="kaikki">Kaikki vastaukset yhdellä sivulla</button>' +
+          '<button class="nappi haalea" id="alusta">Käy vastaukset läpi yksitellen</button>' +
           '<a class="nappi haalea" href="index.html">Takaisin etusivulle</a>' +
         '</div>' +
       '</div>';
 
+    document.getElementById("kaikki").addEventListener("click", function () {
+      tila = "vastaukset";
+      render();
+    });
     document.getElementById("alusta").addEventListener("click", function () {
       tila = "kysymys";
       katselutila = true;
       indeksi = 0;
       paljastettu = true;
+      render();
+    });
+  }
+
+  function renderVastaukset() {
+    var rivit = kysymykset.map(function (k, i) {
+      var vastaus;
+      if (k.tyyppi === "monivalinta") vastaus = k.vaihtoehdot[k.oikea];
+      else if (k.tyyppi === "avoin") vastaus = k.vastaus;
+      else if (k.tyyppi === "jarjesta") vastaus = k.oikea.join(" → ");
+      else vastaus = "";
+
+      return '<li class="kv-rivi">' +
+          '<div class="kv-ylapalkki">' +
+            '<span class="kv-nro">' + (i + 1) + '</span>' +
+            '<span class="chip">' + esc(k.aihe || "") + '</span>' +
+            (k.bonus ? '<span class="chip bonus">Bonus</span>' : '') +
+          '</div>' +
+          '<p class="kv-kysymys">' + esc(k.kysymys) + '</p>' +
+          '<p class="kv-vastaus">' + esc(vastaus) + '</p>' +
+          (k.tarkennus ? '<p class="kv-tarkennus">' + esc(k.tarkennus) + '</p>' : '') +
+        '</li>';
+    }).join("");
+
+    nayttamo.innerHTML =
+      '<div class="kortti kaikkivastaukset">' +
+        '<p class="ylatunniste">' + esc(peli.nimi) + '</p>' +
+        '<h1>Kaikki vastaukset</h1>' +
+        '<ol class="kv-lista">' + rivit + '</ol>' +
+        '<div class="loppu-napit">' +
+          '<button class="nappi haalea" id="takaisin">&larr; Takaisin</button>' +
+          '<a class="nappi haalea" href="index.html">Etusivulle</a>' +
+        '</div>' +
+      '</div>';
+
+    document.getElementById("takaisin").addEventListener("click", function () {
+      tila = "loppu";
       render();
     });
   }

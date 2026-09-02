@@ -26,7 +26,7 @@ käydään läpi ruudulta lopuksi.
 | Tiedosto | Rooli |
 |---|---|
 | `index.html` + `js/etusivu.js` | Etusivu: listaa pelit `PELIT`-taulukosta kortteina |
-| `peli.html` + `js/peli.js` | Pelinäkymä: aloitusruutu → kysymykset → loppu. Näppäinohjaus, vastauksen paljastus, koko ruutu |
+| `peli.html` + `js/peli.js` | Pelinäkymä: aloitusruutu → kysymykset → loppu → "kaikki vastaukset yhdellä sivulla". Näppäinohjaus, vastauksen paljastus, koko ruutu |
 | `vastauslomake.html` + `js/vastauslomake.js` | Tulostettava vastauspaperi (`window.print()`). `?avaimet=1` = tarkistajan avain |
 | `lahteet.html` + `js/lahteet.js` | Lähdesivu: listaa jokaisen kysymyksen vastauksen ja lähteen (`lahde` / `lahdeUrl`). Linkki etusivun alalaidassa |
 | `js/data.js` | **Sisältö: kysymyspankki (`KYSYMYKSET`) + pelit (`PELIT`).** Tätä muokataan useimmiten |
@@ -51,7 +51,7 @@ Jokaisella kysymyksellä uniikki `id` (pikkukirjaimin, ei ääkkösiä). `aihe` 
 - Arpapeli: `satunnainen: true`, `maara: N`. Valinta on siemennetty (URL-parametri `siemen`),
   joten pelinäkymä ja vastauspaperi saadaan täsmäämään.
 
-Nykyiset pelit: **"Pankki- ja finanssivisa"** (`id: pankkivisa`, 26 kys.) ja **"Arpapeli"** (`id: arpa`).
+Nykyiset pelit: **"Pankki- ja finanssivisa"** (`id: pankkivisa`, 30 kys.) ja **"Arpapeli"** (`id: arpa`).
 
 ## Testaus
 
