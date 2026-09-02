@@ -41,7 +41,8 @@ body {
 
 /* Lämmin taustahehku + kultainen aalto alalaidassa (tummat sivut) */
 body.sivu-etusivu,
-body.sivu-peli {
+body.sivu-peli,
+body.sivu-lahteet {
   background-image:
     radial-gradient(120% 90% at 82% 8%, rgba(231, 211, 171, 0.10) 0%, rgba(231, 211, 171, 0) 55%),
     radial-gradient(90% 70% at 10% 100%, rgba(156, 127, 78, 0.12) 0%, rgba(156, 127, 78, 0) 60%),
@@ -49,7 +50,8 @@ body.sivu-peli {
   background-attachment: fixed;
 }
 body.sivu-etusivu::after,
-body.sivu-peli::after {
+body.sivu-peli::after,
+body.sivu-lahteet::after {
   content: "";
   position: fixed;
   left: 0;
@@ -62,7 +64,8 @@ body.sivu-peli::after {
   z-index: 0;
 }
 body.sivu-etusivu > *,
-body.sivu-peli > * { position: relative; z-index: 1; }
+body.sivu-peli > *,
+body.sivu-lahteet > * { position: relative; z-index: 1; }
 
 a { color: var(--kulta-vaalea); text-underline-offset: 3px; }
 
@@ -215,6 +218,62 @@ code {
   font-weight: 300;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
 }
+
+/* ===== Lähteet ===== */
+
+.lahdelista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.lahde-rivi {
+  background: linear-gradient(180deg, rgba(24, 19, 14, 0.9), rgba(15, 12, 10, 0.9));
+  border: 1px solid var(--reuna);
+  border-radius: var(--pyoristys);
+  padding: 1.3rem 1.5rem;
+  backdrop-filter: blur(8px);
+}
+
+.lahde-ylapalkki {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.lahde-kysymys {
+  margin: 0 0 0.7rem;
+  font-weight: 300;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+.lahde-vastaus,
+.lahde-lahde {
+  margin: 0.3rem 0;
+  font-weight: 300;
+  font-size: 0.95rem;
+  color: #d8cfbe;
+}
+.lahde-vastaus { color: var(--teksti); }
+
+.lahde-vastaus span,
+.lahde-lahde span {
+  display: inline-block;
+  min-width: 5.5em;
+  margin-right: 0.6em;
+  color: var(--kulta);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.68rem;
+  font-weight: 500;
+}
+
+.lahde-lahde a { color: var(--kulta-vaalea); }
+.lahde-puuttuu { color: var(--himmea); }
 
 /* ===== Peli ===== */
 

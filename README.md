@@ -1,6 +1,6 @@
 # Tietovisa
 
-Kevyt tietovisa työpaikan tiimi-iltaan. Selaimessa pyörivä staattinen sivu:
+Kevyt tietovisa illanviettoon. Selaimessa pyörivä staattinen sivu:
 näytä kysymykset ruudulta, osallistujat kirjoittavat vastaukset tulostettuun
 vastauspaperiin, ja oikeat vastaukset käydään lopuksi läpi ruudulta.
 
@@ -31,6 +31,9 @@ vastauspaperiin, ja oikeat vastaukset käydään lopuksi läpi ruudulta.
 Arpapelillä on **siemen** (4-numeroinen luku), joka näkyy aloitusruudussa.
 Vastauspaperi arvotaan samalla siemenellä, jotta paperi ja ruutu täsmäävät –
 aloitusruudun *"Avaa vastauspaperi"* -linkki hoitaa tämän automaattisesti.
+
+Etusivun alalaidan **Lähteet**-linkki avaa sivun, joka listaa jokaisen
+kysymyksen vastauksen ja sen lähteen (`lahteet.html`).
 
 ## Kysymysten ja pelien lisääminen
 

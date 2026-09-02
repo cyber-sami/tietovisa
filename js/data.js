@@ -43,6 +43,12 @@
         oikea:   ["Helsinki", "Espoo", "Tampere", "Vantaa"]    // oikea järjestys
       }
 
+   Kaikille tyypeille valinnaiset kentät:
+     tarkennus  - lisätieto, näkyy kun vastaus paljastetaan
+     bonus      - true merkitsee bonuskysymyksen
+     lahde      - vastauksen lähteen nimi (näkyy lahteet.html-sivulla)
+     lahdeUrl   - vapaaehtoinen linkki lähteeseen (tekee lahteesta linkin)
+
    -------------------------------------------------------------------------
    PELIN LISÄÄMINEN
    -------------------------------------------------------------------------
@@ -83,7 +89,9 @@ window.KYSYMYKSET = [
       "Postisäästöpankki"
     ],
     oikea: 0,
-    tarkennus: "Helsingin kaupungin säästöpankki – Suomen ensimmäinen säästöpankki. Aktia juontaa juurensa tähän."
+    tarkennus: "Helsingin kaupungin säästöpankki – Suomen ensimmäinen säästöpankki. Aktia juontaa juurensa tähän.",
+    lahde: "Wikipedia: Aktia",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia"
   },
   {
     id: "aktia-eka-tallettaja",
@@ -92,7 +100,8 @@ window.KYSYMYKSET = [
     kysymys: "Aktian edeltäjän ensimmäinen tallettaja huhtikuussa 1826 oli kalastajan tytär. Mikä oli hänen nimensä?",
     vastaus: "Henna Schalin",
     bonus: true,
-    tarkennus: "Ensimmäinen talletus tehtiin huhtikuussa 1826."
+    tarkennus: "Ensimmäinen talletus tehtiin huhtikuussa 1826.",
+    lahde: "Aktian historiikki – juhlavuoden 1826-aineisto"
   },
   {
     id: "aktia-porssi",
@@ -101,7 +110,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna Aktian osake listautui Helsingin pörssiin?",
     vaihtoehdot: ["2005", "2009", "2013", "2016"],
     oikea: 1,
-    tarkennus: "Aktia on ollut pörssilistattu vuodesta 2009."
+    tarkennus: "Aktia on ollut pörssilistattu vuodesta 2009.",
+    lahde: "Wikipedia: Aktia",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia"
   },
   {
     id: "aktia-paakonttori",
@@ -110,7 +121,9 @@ window.KYSYMYKSET = [
     kysymys: "Missä kaupungissa sijaitsee Aktian pääkonttori?",
     vaihtoehdot: ["Turku", "Vaasa", "Helsinki", "Porvoo"],
     oikea: 2,
-    tarkennus: "Aktian pääkonttori on Helsingissä."
+    tarkennus: "Aktian pääkonttori on Helsingissä.",
+    lahde: "Aktia – Tietoa Aktiasta",
+    lahdeUrl: "https://www.aktia.fi/fi/tietoa-aktiasta"
   },
   {
     id: "aktia-riskivaliokunta",
@@ -118,7 +131,9 @@ window.KYSYMYKSET = [
     tyyppi: "avoin",
     kysymys: "Kuka toimii Aktian hallituksen riskivaliokunnan puheenjohtajana?",
     vastaus: "Maria Jerhamre Engström",
-    tarkennus: "Maria Jerhamre Engström on Aktian hallituksen jäsen ja riskivaliokunnan puheenjohtaja."
+    tarkennus: "Maria Jerhamre Engström on Aktian hallituksen jäsen ja riskivaliokunnan puheenjohtaja.",
+    lahde: "Aktia – Hallinnointi: hallituksen valiokunnat (tarkista vuosittain)",
+    lahdeUrl: "https://www.aktia.fi/fi/tietoa-aktiasta/hallinnointi"
   },
   {
     id: "oma-sp-ongelmat",
@@ -127,7 +142,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna Oma Säästöpankin tilinpäätös- ja arvostusongelmat nousivat laajaan julkisuuteen?",
     vaihtoehdot: ["2021", "2022", "2023", "2024"],
     oikea: 3,
-    tarkennus: "Ongelmat nousivat julkisuuteen 2024, ja ne johtivat muun muassa johdon vaihdoksiin."
+    tarkennus: "Ongelmat nousivat julkisuuteen 2024, ja ne johtivat muun muassa johdon vaihdoksiin.",
+    lahde: "Wikipedia: Oma Säästöpankki; talousmedian uutisointi 2024",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Oma_Säästöpankki"
   },
   {
     id: "asuntolaina-jarjestys",
@@ -136,7 +153,9 @@ window.KYSYMYKSET = [
     kysymys: "Järjestä toimijat Suomen asuntoluottojen markkinaosuuden mukaan suurimmasta pienimpään (suuntaa-antava).",
     kohteet: ["Aktia", "Danske Bank", "Nordea", "OP", "S-Pankki", "Ålandsbanken"],
     oikea: ["OP", "Nordea", "Danske Bank", "S-Pankki", "Aktia", "Ålandsbanken"],
-    tarkennus: "OP on selvästi suurin (~40 % asuntoluottokannasta), Nordea toinen. Loppupää vaihtelee vuosittain – tarkastaja voi antaa osapisteitä lähelle osuneista."
+    tarkennus: "OP on selvästi suurin (~40 % asuntoluottokannasta), Nordea toinen. Loppupää vaihtelee vuosittain – tarkastaja voi antaa osapisteitä lähelle osuneista.",
+    lahde: "Finanssiala ry – pankkien markkinaosuudet (suuntaa-antava, muuttuu vuosittain)",
+    lahdeUrl: "https://www.finanssiala.fi"
   },
   {
     id: "eka-pankkiautomaatti",
@@ -145,7 +164,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna Suomessa otettiin käyttöön ensimmäinen reaaliaikainen (”on line”) pankkiautomaatti?",
     vaihtoehdot: ["1975", "1978", "1980", "1985"],
     oikea: 1,
-    tarkennus: "Suomen Yhdyspankki avasi ensimmäisen reaaliaikaisen MiniSYP-automaatin Tampereella 4.5.1978."
+    tarkennus: "Suomen Yhdyspankki avasi ensimmäisen reaaliaikaisen MiniSYP-automaatin Tampereella 4.5.1978.",
+    lahde: "Wikipedia: Pankkiautomaatti",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Pankkiautomaatti"
   },
   {
     id: "eka-verkkopankki",
@@ -154,7 +175,9 @@ window.KYSYMYKSET = [
     kysymys: "Milloin ensimmäiset verkkopankkipalvelut otettiin Suomessa käyttöön?",
     vaihtoehdot: ["1982", "1989", "1996", "2001"],
     oikea: 0,
-    tarkennus: "Suomen Yhdyspankki tarjosi yritysasiakkaille sähköisen pankkiyhteyden jo 1982 – yhtenä maailman ensimmäisistä. Kuluttajille palvelut yleistyivät 1980-luvun kuluessa."
+    tarkennus: "Suomen Yhdyspankki tarjosi yritysasiakkaille sähköisen pankkiyhteyden jo 1982 – yhtenä maailman ensimmäisistä. Kuluttajille palvelut yleistyivät 1980-luvun kuluessa.",
+    lahde: "Wikipedia: Verkkopankki",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Verkkopankki"
   },
   {
     id: "suomen-pankki-perustettu",
@@ -163,7 +186,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna Suomen Pankki perustettiin?",
     vaihtoehdot: ["1811", "1860", "1906", "1917"],
     oikea: 0,
-    tarkennus: "Suomen Pankki perustettiin 1811, jo ennen Suomen itsenäistymistä. Se on yksi maailman vanhimmista keskuspankeista."
+    tarkennus: "Suomen Pankki perustettiin 1811, jo ennen Suomen itsenäistymistä. Se on yksi maailman vanhimmista keskuspankeista.",
+    lahde: "Suomen Pankki – Suomen Pankin historia",
+    lahdeUrl: "https://www.suomenpankki.fi"
   },
 
   /* ---------- Finanssiala, sääntely ja yleissivistys ---------- */
@@ -180,7 +205,9 @@ window.KYSYMYKSET = [
       "100 milj. € tai 10 % liikevaihdosta"
     ],
     oikea: 1,
-    tarkennus: "Ylempi taso: 20 milj. € tai 4 % konsernin maailmanlaajuisesta vuosiliikevaihdosta – kumpi on suurempi."
+    tarkennus: "Ylempi taso: 20 milj. € tai 4 % konsernin maailmanlaajuisesta vuosiliikevaihdosta – kumpi on suurempi.",
+    lahde: "Yleinen tietosuoja-asetus (EU) 2016/679, 83 artikla",
+    lahdeUrl: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
   },
   {
     id: "operatiiviset-tappiot",
@@ -194,7 +221,9 @@ window.KYSYMYKSET = [
       "Luottotappiot"
     ],
     oikea: 2,
-    tarkennus: "Luottotappiot ovat luottoriskiä, eivät operatiivista riskiä. Valtaosa operatiivisista tappiotapahtumista liittyy prosesseihin ja inhimillisiin virheisiin."
+    tarkennus: "Luottotappiot ovat luottoriskiä, eivät operatiivista riskiä. Valtaosa operatiivisista tappiotapahtumista liittyy prosesseihin ja inhimillisiin virheisiin.",
+    lahde: "Baselin pankkivalvontakomitea (BIS) – operatiivisen riskin tappioluokat",
+    lahdeUrl: "https://www.bis.org/bcbs/"
   },
   {
     id: "vanhin-keskuspankki",
@@ -203,7 +232,9 @@ window.KYSYMYKSET = [
     kysymys: "Mikä on maailman vanhin edelleen toimiva keskuspankki?",
     vaihtoehdot: ["Bank of England", "Sveriges Riksbank", "Banque de France", "Suomen Pankki"],
     oikea: 1,
-    tarkennus: "Sveriges Riksbank perustettiin 1668. Bank of England 1694, Suomen Pankki 1811."
+    tarkennus: "Sveriges Riksbank perustettiin 1668. Bank of England 1694, Suomen Pankki 1811.",
+    lahde: "Sveriges Riksbank – About the Riksbank / history",
+    lahdeUrl: "https://www.riksbank.se"
   },
   {
     id: "basel-pilarit",
@@ -212,7 +243,9 @@ window.KYSYMYKSET = [
     kysymys: "Mikä näistä EI kuulu Basel-kehikon kolmeen pilariin?",
     vaihtoehdot: ["Pääomavaatimukset", "Markkinakuri", "Viranomaisvalvonta", "Kuluttajansuoja"],
     oikea: 3,
-    tarkennus: "Kolme pilaria: 1) vähimmäispääomavaatimukset, 2) valvojan arvio, 3) markkinakuri ja julkistaminen."
+    tarkennus: "Kolme pilaria: 1) vähimmäispääomavaatimukset, 2) valvojan arvio, 3) markkinakuri ja julkistaminen.",
+    lahde: "Baselin pankkivalvontakomitea (BIS) – Basel-kehikon kolme pilaria",
+    lahdeUrl: "https://www.bis.org/bcbs/"
   },
   {
     id: "sepa-lyhenne",
@@ -226,7 +259,9 @@ window.KYSYMYKSET = [
       "Standard Electronic Payment Agreement"
     ],
     oikea: 0,
-    tarkennus: "Yhtenäinen euromaksualue."
+    tarkennus: "Yhtenäinen euromaksualue.",
+    lahde: "Euroopan keskuspankki – SEPA (yhtenäinen euromaksualue)",
+    lahdeUrl: "https://www.ecb.europa.eu/paym/integration/retail/sepa/html/index.en.html"
   },
   {
     id: "euro-kateinen",
@@ -235,7 +270,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna euro otettiin käyttöön käteisenä (setelit ja kolikot) Suomessa?",
     vaihtoehdot: ["1999", "2000", "2002", "2004"],
     oikea: 2,
-    tarkennus: "Eurokäteinen tuli käyttöön 1.1.2002. Tilivaluuttana euro oli jo 1999."
+    tarkennus: "Eurokäteinen tuli käyttöön 1.1.2002. Tilivaluuttana euro oli jo 1999.",
+    lahde: "Suomen Pankki / EKP – euron käyttöönotto",
+    lahdeUrl: "https://www.suomenpankki.fi"
   },
   {
     id: "talletussuoja",
@@ -244,7 +281,9 @@ window.KYSYMYKSET = [
     kysymys: "Kuinka suuri on tallettajan talletussuoja suomalaisessa pankissa (tallettajaa ja pankkia kohti)?",
     vaihtoehdot: ["20 000 €", "50 000 €", "100 000 €", "Rajaton"],
     oikea: 2,
-    tarkennus: "EU-tasoinen talletussuoja on 100 000 € tallettajaa ja pankkia kohti."
+    tarkennus: "EU-tasoinen talletussuoja on 100 000 € tallettajaa ja pankkia kohti.",
+    lahde: "Rahoitusvakausvirasto – talletussuoja",
+    lahdeUrl: "https://rvv.fi/talletussuoja"
   },
   {
     id: "iban-pituus",
@@ -253,7 +292,9 @@ window.KYSYMYKSET = [
     kysymys: "Montako merkkiä suomalaisessa IBAN-tilinumerossa on?",
     vaihtoehdot: ["14", "16", "18", "20"],
     oikea: 2,
-    tarkennus: "Suomalainen IBAN on 18 merkkiä: FI + 16 numeroa."
+    tarkennus: "Suomalainen IBAN on 18 merkkiä: FI + 16 numeroa.",
+    lahde: "Finanssiala ry / ISO 13616 – IBAN-tilinumeron rakenne",
+    lahdeUrl: "https://www.finanssiala.fi"
   },
   {
     id: "ekp-sijainti",
@@ -262,7 +303,9 @@ window.KYSYMYKSET = [
     kysymys: "Missä kaupungissa Euroopan keskuspankin (EKP) pääkonttori sijaitsee?",
     vaihtoehdot: ["Bryssel", "Frankfurt", "Luxemburg", "Strasbourg"],
     oikea: 1,
-    tarkennus: "EKP toimii Frankfurt am Mainissa."
+    tarkennus: "EKP toimii Frankfurt am Mainissa.",
+    lahde: "Euroopan keskuspankki – yhteystiedot (Frankfurt am Main)",
+    lahdeUrl: "https://www.ecb.europa.eu"
   },
 
   /* ---------- Kevyet yleiskysymykset ---------- */
@@ -273,7 +316,8 @@ window.KYSYMYKSET = [
     tyyppi: "monivalinta",
     kysymys: "Minkä maan valuutta on jeni?",
     vaihtoehdot: ["Kiina", "Etelä-Korea", "Japani", "Thaimaa"],
-    oikea: 2
+    oikea: 2,
+    lahde: "Yleistieto – Japanin jeni (JPY)"
   },
   {
     id: "viisisataa-seteli-vari",
@@ -282,7 +326,9 @@ window.KYSYMYKSET = [
     kysymys: "Minkä värinen on 500 euron seteli?",
     vaihtoehdot: ["Violetti", "Vihreä", "Punainen", "Sininen"],
     oikea: 0,
-    tarkennus: "500 € seteli on violetti. Uusia ei ole painettu vuoden 2019 jälkeen."
+    tarkennus: "500 € seteli on violetti. Uusia ei ole painettu vuoden 2019 jälkeen.",
+    lahde: "Euroopan keskuspankki – eurosetelit",
+    lahdeUrl: "https://www.ecb.europa.eu/euro/banknotes/html/index.fi.html"
   },
   {
     id: "buffett-yhtio",
@@ -290,7 +336,9 @@ window.KYSYMYKSET = [
     tyyppi: "monivalinta",
     kysymys: "Minkä sijoitusyhtiön johdossa Warren Buffett on toiminut vuosikymmeniä?",
     vaihtoehdot: ["Berkshire Hathaway", "BlackRock", "Vanguard Group", "Bridgewater"],
-    oikea: 0
+    oikea: 0,
+    lahde: "Wikipedia: Warren Buffett",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Warren_Buffett"
   },
   {
     id: "porssi-harka",
@@ -299,7 +347,8 @@ window.KYSYMYKSET = [
     kysymys: "Millä eläimellä kuvataan nousevaa pörssikurssia?",
     vaihtoehdot: ["Karhu", "Härkä", "Susi", "Kotka"],
     oikea: 1,
-    tarkennus: "Nouseva markkina = härkämarkkina (bull), laskeva = karhumarkkina (bear)."
+    tarkennus: "Nouseva markkina = härkämarkkina (bull), laskeva = karhumarkkina (bear).",
+    lahde: "Yleistieto – härkämarkkina (nouseva) ja karhumarkkina (laskeva)"
   },
   {
     id: "satamarkka-seteli",
@@ -308,7 +357,9 @@ window.KYSYMYKSET = [
     kysymys: "Kuka oli kuvattuna viimeisimmässä 100 markan setelissä?",
     vaihtoehdot: ["Jean Sibelius", "Elias Lönnrot", "J. V. Snellman", "Aleksis Kivi"],
     oikea: 0,
-    tarkennus: "Viimeisessä markkasarjassa 100 markan setelissä oli säveltäjä Jean Sibelius."
+    tarkennus: "Viimeisessä markkasarjassa 100 markan setelissä oli säveltäjä Jean Sibelius.",
+    lahde: "Suomen Pankki, Rahamuseo – markka-ajan setelit",
+    lahdeUrl: "https://www.suomenpankki.fi"
   },
   {
     id: "psd2",
@@ -322,7 +373,9 @@ window.KYSYMYKSET = [
       "Sijoituspalveludirektiivi"
     ],
     oikea: 0,
-    tarkennus: "PSD2 avasi mm. tilitiedot kolmansille palveluntarjoajille (open banking) ja toi vahvan tunnistautumisen."
+    tarkennus: "PSD2 avasi mm. tilitiedot kolmansille palveluntarjoajille (open banking) ja toi vahvan tunnistautumisen.",
+    lahde: "Toinen maksupalveludirektiivi (EU) 2015/2366",
+    lahdeUrl: "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
   },
   {
     id: "nordea-kotipaikka",
@@ -331,7 +384,9 @@ window.KYSYMYKSET = [
     kysymys: "Minä vuonna Nordea siirsi konsernin kotipaikan Ruotsista Suomeen?",
     vaihtoehdot: ["2014", "2016", "2018", "2020"],
     oikea: 2,
-    tarkennus: "Nordean kotipaikka siirtyi Helsinkiin 1.10.2018, jolloin se tuli EKP:n pankkivalvonnan piiriin."
+    tarkennus: "Nordean kotipaikka siirtyi Helsinkiin 1.10.2018, jolloin se tuli EKP:n pankkivalvonnan piiriin.",
+    lahde: "Wikipedia: Nordea; Nordean pörssitiedote 2018",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Nordea"
   }
 ];
 

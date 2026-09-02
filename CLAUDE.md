@@ -4,7 +4,7 @@ Ohjeet Claude Codelle tässä repossa. Uusi sessio: lue tämä ensin.
 
 ## Mikä tämä on
 
-Kevyt **suomenkielinen tietovisa** työpaikan (Aktia) tiimi-iltaan, ~25 osallistujaa.
+Kevyt **suomenkielinen tietovisa** illanviettoon, ~25 osallistujaa.
 Selaimessa pyörivä staattinen sivu: kysymykset näytetään valkokankaalta/telkkarista,
 osallistujat kirjoittavat vastaukset tulostettuun vastauspaperiin, oikeat vastaukset
 käydään läpi ruudulta lopuksi.
@@ -28,6 +28,7 @@ käydään läpi ruudulta lopuksi.
 | `index.html` + `js/etusivu.js` | Etusivu: listaa pelit `PELIT`-taulukosta kortteina |
 | `peli.html` + `js/peli.js` | Pelinäkymä: aloitusruutu → kysymykset → loppu. Näppäinohjaus, vastauksen paljastus, koko ruutu |
 | `vastauslomake.html` + `js/vastauslomake.js` | Tulostettava vastauspaperi (`window.print()`). `?avaimet=1` = tarkistajan avain |
+| `lahteet.html` + `js/lahteet.js` | Lähdesivu: listaa jokaisen kysymyksen vastauksen ja lähteen (`lahde` / `lahdeUrl`). Linkki etusivun alalaidassa |
 | `js/data.js` | **Sisältö: kysymyspankki (`KYSYMYKSET`) + pelit (`PELIT`).** Tätä muokataan useimmiten |
 | `js/yhteinen.js` | Apufunktiot: parametrit, kysymysten haku, siemennetty arvonta (mulberry32), sekoitus |
 | `css/style.css` | Kaikki tyylit. Tumma kulta/musta-teema ruudulle; `@media print` pitää vastauspaperin mustavalkoisena |
@@ -43,6 +44,7 @@ kaikille tyypeille. Lyhyesti:
 `jarjesta` (`kohteet` näytetään, `oikea` on oikea järjestys).
 Jokaisella kysymyksellä uniikki `id` (pikkukirjaimin, ei ääkkösiä). `aihe` näkyy chippinä,
 `tarkennus` näkyy kun vastaus paljastetaan, `bonus: true` merkitsee bonuskysymyksen.
+`lahde` (ja valinnainen `lahdeUrl`) näkyy `lahteet.html`-sivulla – lisää se uusiin kysymyksiin.
 
 **Pelit `PELIT`-listassa:**
 - Kiinteä peli: `kysymykset: [...]` = lista kysymysten `id`:itä halutussa järjestyksessä.
