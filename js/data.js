@@ -91,17 +91,18 @@ window.KYSYMYKSET = [
     oikea: 0,
     tarkennus: "Helsingin kaupungin säästöpankki – Suomen ensimmäinen säästöpankki. Aktia juontaa juurensa tähän.",
     lahde: "Wikipedia: Aktia",
-    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia"
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia-pankki"
   },
   {
     id: "aktia-eka-tallettaja",
     aihe: "Aktia",
     tyyppi: "avoin",
     kysymys: "Aktian edeltäjän ensimmäinen tallettaja huhtikuussa 1826 oli kalastajan tytär. Mikä oli hänen nimensä?",
-    vastaus: "Henna Schalin",
+    vastaus: "Sophia Albertina Schelin",
     bonus: true,
-    tarkennus: "Ensimmäinen talletus tehtiin huhtikuussa 1826.",
-    lahde: "Aktian historiikki – juhlavuoden 1826-aineisto"
+    tarkennus: "Pankki avasi ovensa 8.4.1826, ja kalastajantytär Sophia Albertina Schelin talletti säästötilille numero 1 kuusitoista šillinkiä.",
+    lahde: "Wikipedia: Aktia-pankki",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia-pankki"
   },
   {
     id: "aktia-porssi",
@@ -112,7 +113,7 @@ window.KYSYMYKSET = [
     oikea: 1,
     tarkennus: "Aktia on ollut pörssilistattu vuodesta 2009.",
     lahde: "Wikipedia: Aktia",
-    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia"
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Aktia-pankki"
   },
   {
     id: "aktia-paakonttori",
@@ -367,13 +368,13 @@ window.KYSYMYKSET = [
     tyyppi: "monivalinta",
     kysymys: "Mitä EU:n lyhenne PSD2 tarkoittaa?",
     vaihtoehdot: [
-      "Toinen maksupalveludirektiivi (Payment Services Directive 2)",
+      "Toinen maksupalveludirektiivi",
       "Pankkien vakavaraisuusdirektiivi",
       "Henkilötietojen suojadirektiivi",
       "Sijoituspalveludirektiivi"
     ],
     oikea: 0,
-    tarkennus: "PSD2 avasi mm. tilitiedot kolmansille palveluntarjoajille (open banking) ja toi vahvan tunnistautumisen.",
+    tarkennus: "PSD2 = Payment Services Directive 2 eli toinen maksupalveludirektiivi. Se avasi mm. tilitiedot kolmansille palveluntarjoajille (open banking) ja toi vahvan tunnistautumisen.",
     lahde: "Toinen maksupalveludirektiivi (EU) 2015/2366",
     lahdeUrl: "https://eur-lex.europa.eu/eli/dir/2015/2366/oj"
   },
