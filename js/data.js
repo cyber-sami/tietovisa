@@ -737,6 +737,37 @@ window.KYSYMYKSET = [
     tarkennus: "Dolly Parton on Miley Cyrusin kummitäti. Cyrusin isä Billy Ray Cyrus ja Parton tunsivat toisensa jo ennen Hannah Montana -sarjaa, jossa Parton esiintyi vierailijana.",
     lahde: "Wikipedia: Miley Cyrus",
     lahdeUrl: "https://en.wikipedia.org/wiki/Miley_Cyrus"
+  },
+  {
+    id: "brent-hinta-2026",
+    aihe: "Talous",
+    tyyppi: "monivalinta",
+    kysymys: "Kuinka paljon raakaöljyn (Brent) hinta on noussut vuoden 2026 alusta?",
+    vaihtoehdot: ["Noin 10 %", "Noin 25 %", "Noin 50 %", "Noin 100 %"],
+    oikea: 2,
+    tarkennus: "Brent maksoi vuoden alussa noin 61 dollaria tynnyriltä ja joulukuun alussa noin 90 dollaria, eli nousua on noin 50 %. Hinta elää päivittäin, joten luku on suuntaa-antava.",
+    lahde: "World Oil Monitor: Brent Crude Oil Price",
+    lahdeUrl: "https://worldoilmonitor.com/brent"
+  },
+  {
+    id: "spacex-listautuminen",
+    aihe: "Talous",
+    tyyppi: "avoin",
+    kysymys: "Mikä yhtiö teki vuonna 2026 historian suurimman pörssilistautumisen?",
+    vastaus: "SpaceX",
+    tarkennus: "SpaceX listautui Nasdaqiin 12.6.2026 ja keräsi noin 75 miljardia dollaria. Yhtiön arvo oli listautumishinnalla noin 1,77 biljoonaa dollaria, ja ensimmäisen kauppapäivän päätteeksi yli 2 biljoonaa.",
+    lahde: "CBS News: SpaceX stock soars on first day of trading",
+    lahdeUrl: "https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/"
+  },
+  {
+    id: "nvidia-puheenjohtaja",
+    aihe: "Teknologia",
+    tyyppi: "avoin",
+    kysymys: "Mikä uusi tehtävä perustettiin Nvidian hallitukseen ensimmäistä kertaa toimitusjohtajan eron yhteydessä?",
+    vastaus: "Hallituksen puheenjohtaja (Harvey C. Jones)",
+    tarkennus: "Jensen Huang erosi toimitusjohtajan tehtävästä (ilmoitus 12.11.2026), ja talousjohtaja Colette Kress nimitettiin väliaikaiseksi toimitusjohtajaksi. Harvey C. Jones nimitettiin yhtiön ensimmäiseksi hallituksen puheenjohtajaksi. Huang palasi toimitusjohtajaksi 23.11.2026, 11 päivää eronsa jälkeen.",
+    lahde: "NVIDIA Newsroom: NVIDIA Announces CEO Transition",
+    lahdeUrl: "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
   }
 ];
 
@@ -814,7 +845,10 @@ window.PELIT = [
       "joulupukin-koti",
       "dolly-vai-mariah-levymyynti",
       "striimatuin-joululaulu",
-      "dollyn-kummityttona"
+      "dollyn-kummityttona",
+      "brent-hinta-2026",
+      "spacex-listautuminen",
+      "nvidia-puheenjohtaja"
     ]
   },
   {
