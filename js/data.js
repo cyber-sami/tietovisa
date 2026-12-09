@@ -675,6 +675,66 @@ window.KYSYMYKSET = [
     tarkennus: "Wham! – Last Christmas (1984).",
     lahde: "Wikipedia: Last Christmas",
     lahdeUrl: "https://en.wikipedia.org/wiki/Last_Christmas"
+  },
+  {
+    id: "last-christmas-julkaisuvuosi",
+    aihe: "Joulumusiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Minä vuonna Wham! julkaisi kappaleen \"Last Christmas\"?",
+    vaihtoehdot: ["1974", "1984", "1994", "2004"],
+    oikea: 1,
+    tarkennus: "Last Christmas julkaistiin joulukuussa 1984.",
+    lahde: "Wikipedia: Last Christmas",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Last_Christmas"
+  },
+  {
+    id: "joulupukin-koti",
+    aihe: "Joulu",
+    tyyppi: "monivalinta",
+    kysymys: "Mistä joulupukin kerrotaan olevan kotoisin?",
+    vaihtoehdot: ["Korvatunturilta", "Pyhätunturilta", "Napapiirin Rovaniemeltä", "Saanatunturilta"],
+    oikea: 0,
+    tarkennus: "Suomalaisen perimätiedon mukaan joulupukki asuu Korvatunturilla Lapissa. Rovaniemellä on joulupukin virallinen kaupunki ja Joulupukin Pajakylä.",
+    lahde: "Wikipedia: Joulupukki",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Joulupukki"
+  },
+  {
+    id: "dolly-vai-mariah-levymyynti",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kumpi artisti on myynyt enemmän levyjä: Dolly Parton vai Mariah Carey?",
+    vaihtoehdot: ["Dolly Parton", "Mariah Carey"],
+    oikea: 1,
+    tarkennus: "Mariah Careyn arvioidaan myyneen yli 200 miljoonaa levyä ympäri maailmaa, Dolly Partonin noin 100 miljoonaa. Luvut ovat arvioita.",
+    lahde: "Wikipedia: Mariah Carey",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Mariah_Carey"
+  },
+  {
+    id: "striimatuin-joululaulu",
+    aihe: "Joulumusiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä joululaulu on striimatuin Spotifyssa kautta aikojen?",
+    vaihtoehdot: [
+      "Last Christmas (Wham!)",
+      "All I Want for Christmas Is You (Mariah Carey)",
+      "Rockin' Around the Christmas Tree (Brenda Lee)",
+      "Jingle Bell Rock (Bobby Helms)"
+    ],
+    oikea: 1,
+    tarkennus: "Mariah Careyn kappale on Spotifyn striimatuin joululaulu; Wham!:n Last Christmas on yleensä kakkosena. Järjestys perustuu striimimääriin, ei esim. radiosoittoihin.",
+    lahde: "CBS News: Spotify reveals most-streamed holiday songs",
+    lahdeUrl: "https://www.cbsnews.com/news/mariah-carey-spotify-reveals-most-streamed-holiday-songs"
+  },
+  {
+    id: "dollyn-kummityttona",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka popartisti on Dolly Partonin kummityttö?",
+    vaihtoehdot: ["Taylor Swift", "Miley Cyrus", "Selena Gomez", "Billie Eilish"],
+    oikea: 1,
+    tarkennus: "Dolly Parton on Miley Cyrusin kummitäti. Cyrusin isä Billy Ray Cyrus ja Parton tunsivat toisensa jo ennen Hannah Montana -sarjaa, jossa Parton esiintyi vierailijana.",
+    lahde: "Wikipedia: Miley Cyrus",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Miley_Cyrus"
   }
 ];
 
@@ -746,7 +806,12 @@ window.PELIT = [
       "haloo-helsinki-jasenet",
       "dolly-i-will-always-love-you",
       "mariah-julkaisuvuosi",
-      "last-christmas-sanat"
+      "last-christmas-sanat",
+      "last-christmas-julkaisuvuosi",
+      "joulupukin-koti",
+      "dolly-vai-mariah-levymyynti",
+      "striimatuin-joululaulu",
+      "dollyn-kummityttona"
     ]
   },
   {
