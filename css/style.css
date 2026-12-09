@@ -22,6 +22,18 @@
   --varjo: 0 30px 80px -20px rgba(0, 0, 0, 0.7);
   --pyoristys: 18px;
 
+  /* Teemoitettavat osat (ylikirjoitetaan esim. body.teema-joulu -lohkossa) */
+  --kulta-rgb: 201, 168, 106;
+  --pan-a-rgb: 24, 19, 14;
+  --pan-b-rgb: 15, 12, 10;
+  --pehmea-a: #c9c0af;
+  --pehmea-b: #d8cfbe;
+  --aalto: url("../img/aalto.svg");
+  --sivu-tausta:
+    radial-gradient(120% 90% at 82% 8%, rgba(231, 211, 171, 0.10) 0%, rgba(231, 211, 171, 0) 55%),
+    radial-gradient(90% 70% at 10% 100%, rgba(156, 127, 78, 0.12) 0%, rgba(156, 127, 78, 0) 60%),
+    linear-gradient(180deg, #0c0b0a 0%, #100d0a 45%, #0b0a09 100%);
+
   --fontti: "Montserrat", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   font-family: var(--fontti);
 }
@@ -43,10 +55,7 @@ body {
 body.sivu-etusivu,
 body.sivu-peli,
 body.sivu-lahteet {
-  background-image:
-    radial-gradient(120% 90% at 82% 8%, rgba(231, 211, 171, 0.10) 0%, rgba(231, 211, 171, 0) 55%),
-    radial-gradient(90% 70% at 10% 100%, rgba(156, 127, 78, 0.12) 0%, rgba(156, 127, 78, 0) 60%),
-    linear-gradient(180deg, #0c0b0a 0%, #100d0a 45%, #0b0a09 100%);
+  background-image: var(--sivu-tausta);
   background-attachment: fixed;
 }
 body.sivu-etusivu::after,
@@ -58,7 +67,7 @@ body.sivu-lahteet::after {
   right: 0;
   bottom: 0;
   height: min(42vh, 380px);
-  background: url("../img/aalto.svg") bottom center / cover no-repeat;
+  background: var(--aalto) bottom center / cover no-repeat;
   opacity: 0.4;
   pointer-events: none;
   z-index: 0;
@@ -114,7 +123,7 @@ code {
   text-decoration: none;
   transition: transform 0.08s ease, box-shadow 0.2s ease, filter 0.2s ease;
 }
-.nappi:hover { filter: brightness(1.06); box-shadow: 0 10px 30px -10px rgba(201, 168, 106, 0.5); }
+.nappi:hover { filter: brightness(1.06); box-shadow: 0 10px 30px -10px rgba(var(--kulta-rgb), 0.5); }
 .nappi:active { transform: translateY(1px); }
 .nappi:disabled { opacity: 0.35; cursor: not-allowed; box-shadow: none; filter: none; }
 .nappi.iso { font-size: 1.15rem; padding: 0.9em 2.4em; margin: 0.8em 0; }
@@ -125,7 +134,7 @@ code {
 }
 .nappi.haalea:hover { border-color: var(--reuna-vahva); box-shadow: none; }
 .nappi.haalea.korosta { color: var(--kulta-vaalea); border-color: var(--reuna-vahva); }
-.nappi.haalea.korosta:hover { background: rgba(201, 168, 106, 0.1); }
+.nappi.haalea.korosta:hover { background: rgba(var(--kulta-rgb), 0.1); }
 
 /* ===== Etusivu ===== */
 
@@ -161,7 +170,7 @@ code {
 }
 
 .pelikortti {
-  background: linear-gradient(180deg, rgba(24, 19, 14, 0.9), rgba(15, 12, 10, 0.9));
+  background: linear-gradient(180deg, rgba(var(--pan-a-rgb), 0.9), rgba(var(--pan-b-rgb), 0.9));
   border: 1px solid var(--reuna);
   border-radius: var(--pyoristys);
   overflow: hidden;
@@ -213,7 +222,7 @@ code {
 
 .footer {
   margin-top: 3rem;
-  color: #c9c0af;
+  color: var(--pehmea-a);
   font-size: 0.9rem;
   font-weight: 300;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
@@ -230,7 +239,7 @@ code {
 }
 
 .lahde-rivi {
-  background: linear-gradient(180deg, rgba(24, 19, 14, 0.9), rgba(15, 12, 10, 0.9));
+  background: linear-gradient(180deg, rgba(var(--pan-a-rgb), 0.9), rgba(var(--pan-b-rgb), 0.9));
   border: 1px solid var(--reuna);
   border-radius: var(--pyoristys);
   padding: 1.3rem 1.5rem;
@@ -256,7 +265,7 @@ code {
   margin: 0.3rem 0;
   font-weight: 300;
   font-size: 0.95rem;
-  color: #d8cfbe;
+  color: var(--pehmea-b);
 }
 .lahde-vastaus { color: var(--teksti); }
 
@@ -288,7 +297,7 @@ code {
 .kortti {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0)),
-    linear-gradient(180deg, rgba(23, 18, 13, 0.92), rgba(14, 11, 9, 0.94));
+    linear-gradient(180deg, rgba(var(--pan-a-rgb), 0.92), rgba(var(--pan-b-rgb), 0.94));
   border: 1px solid var(--reuna);
   border-radius: 26px;
   padding: clamp(2.25rem, 6vw, 4rem);
@@ -337,7 +346,7 @@ code {
   display: block;
   height: 100%;
   background: var(--kulta-liuku);
-  box-shadow: 0 0 12px rgba(201, 168, 106, 0.6);
+  box-shadow: 0 0 12px rgba(var(--kulta-rgb), 0.6);
   transition: width 0.35s ease;
 }
 
@@ -379,7 +388,7 @@ code {
   display: flex;
   align-items: center;
   gap: 1.1rem;
-  background: linear-gradient(180deg, rgba(24, 19, 14, 0.82), rgba(16, 13, 10, 0.82));
+  background: linear-gradient(180deg, rgba(var(--pan-a-rgb), 0.82), rgba(var(--pan-b-rgb), 0.82));
   border: 1px solid var(--reuna);
   border-radius: 14px;
   backdrop-filter: blur(6px);
@@ -405,7 +414,7 @@ code {
 }
 .vaihtoehto.valittu {
   border-color: var(--reuna-vahva);
-  background: rgba(201, 168, 106, 0.12);
+  background: rgba(var(--kulta-rgb), 0.12);
 }
 .vaihtoehto.valittu .kirjain { background: var(--kulta-liuku); color: #1c1710; border-color: transparent; }
 .vaihtoehto.oikein {
@@ -440,11 +449,11 @@ code {
 .tarkennus {
   margin-top: 1.5rem;
   padding: 1rem 1.3rem;
-  background: linear-gradient(180deg, rgba(24, 19, 14, 0.9), rgba(16, 13, 10, 0.9));
+  background: linear-gradient(180deg, rgba(var(--pan-a-rgb), 0.9), rgba(var(--pan-b-rgb), 0.9));
   border: 1px solid var(--reuna);
   border-left: 2px solid var(--kulta);
   border-radius: 8px;
-  color: #d8cfbe;
+  color: var(--pehmea-b);
   font-weight: 300;
   font-size: 1.02rem;
   backdrop-filter: blur(6px);
@@ -524,6 +533,43 @@ code {
   font-weight: 300;
   color: var(--himmea);
 }
+
+/* ===== Joulu-teema (peli.teema = "joulu") =====
+   Syvä joulunpunainen, kulta, valkoinen ja kuusenvihreä. Vaikuttaa vain
+   siihen peliin, jolla on teema; muut pelit pysyvät mustakultaisina. */
+
+.teema-joulu,
+body.teema-joulu {
+  --tausta: #2a0509;
+  --tausta-lampo: #3a0a10;
+  --paneeli: rgba(255, 255, 255, 0.05);
+  --paneeli-2: rgba(255, 255, 255, 0.09);
+  --reuna: rgba(233, 201, 130, 0.30);
+  --reuna-vahva: rgba(233, 201, 130, 0.65);
+  --teksti: #fffaf0;
+  --himmea: #e0c9bd;
+  --kulta: #e3bf72;
+  --kulta-vaalea: #f6e3b4;
+  --kulta-tumma: #b8934a;
+  --kulta-liuku: linear-gradient(120deg, #f6e3b4 0%, #e3bf72 48%, #b8934a 100%);
+  --oikein: #8fd6a5;
+  --oikein-tausta: rgba(143, 214, 165, 0.18);
+  --vaarin: #ffb3a3;
+  --vaarin-tausta: rgba(255, 179, 163, 0.16);
+  --varjo: 0 30px 80px -20px rgba(20, 0, 3, 0.8);
+
+  --kulta-rgb: 227, 191, 114;
+  --pan-a-rgb: 74, 12, 20;
+  --pan-b-rgb: 46, 6, 12;
+  --pehmea-a: #f0dcd2;
+  --pehmea-b: #fbeee4;
+  --aalto: url("../img/aalto-joulu.svg");
+  --sivu-tausta:
+    radial-gradient(120% 90% at 82% 6%, rgba(246, 227, 180, 0.16) 0%, rgba(246, 227, 180, 0) 55%),
+    radial-gradient(90% 70% at 8% 100%, rgba(31, 94, 62, 0.45) 0%, rgba(31, 94, 62, 0) 62%),
+    linear-gradient(180deg, #4a0b14 0%, #5c0f1a 45%, #2e060c 100%);
+}
+body.teema-joulu .pelikortti-toiminnot { background: rgba(20, 40, 28, 0.45); }
 
 /* ===== Vastauspaperi (näyttö + tulostus) ===== */
 

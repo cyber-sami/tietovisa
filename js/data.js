@@ -62,6 +62,8 @@
         kysymykset: ["esimerkki-mv", "esimerkki-avoin"]   // kysymysten id:t
       }
 
+   Valinnainen "teema": "joulu" antaa pelille joulun värit (pelinäkymä + etusivun kortti).
+
    Arpapeli (satunnaiset kysymykset joka kierrokselle):
       {
         id: "arpa",
@@ -782,6 +784,7 @@ window.PELIT = [
   },
   {
     id: "musavisa2026",
+    teema: "joulu",           // joulun väriteema (css: body.teema-joulu)
     nimi: "Musa- ja vuosi 2026 -visa",
     kuvaus: "Euroviisuja, joulumusiikkia, suomipoppia ja kaikki, mitä vuonna 2026 tapahtui.",
     kysymykset: [

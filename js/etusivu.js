@@ -9,7 +9,7 @@
       : ratkaisePelinKysymykset(peli).length + " kysymystä";
 
     var li = document.createElement("li");
-    li.className = "pelikortti";
+    li.className = "pelikortti" + (peli.teema ? " teema-" + peli.teema : "");
 
     var pelilinkki = "peli.html?peli=" + encodeURIComponent(peli.id);
     var paperilinkki = "vastauslomake.html?peli=" + encodeURIComponent(peli.id);

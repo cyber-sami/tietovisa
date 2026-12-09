@@ -18,6 +18,8 @@
     return;
   }
 
+  if (peli.teema) { document.body.classList.add("teema-" + peli.teema); }
+
   /* Arpapelille siemen: URL:sta tai arvotaan ja lisätään osoitteeseen,
      jotta sama setti saadaan myös vastauspaperiin. */
   var siemen = null;

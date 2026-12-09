@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="tayte" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#0f2a1c" stop-opacity="0"/>
+      <stop offset="0.30" stop-color="#1f5a3b" stop-opacity="0.45"/>
+      <stop offset="0.62" stop-color="#3f9a6a" stop-opacity="0.85"/>
+      <stop offset="0.82" stop-color="#8fd6a5" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#e3bf72" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="tayte2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#173d29" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2a7a50" stop-opacity="0.4"/>
+      <stop offset="0.85" stop-color="#3f9a6a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#e3bf72" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="reuna" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e3bf72" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#f6e3b4" stop-opacity="0.9"/>
+      <stop offset="0.8" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#f6e3b4" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- takimmainen, himmeä nauha -->
+  <path d="M0,470 C 260,400 430,560 720,470 C 980,388 1160,430 1440,320 L1440,620 L0,620 Z"
+        fill="url(#tayte2)"/>
+
+  <!-- pääaalto -->
+  <path d="M0,430 C 300,330 470,545 770,430 C 1030,330 1200,372 1440,250 L1440,620 L0,620 Z"
+        fill="url(#tayte)"/>
+
+  <!-- kirkas yläreuna -->
+  <path d="M0,430 C 300,330 470,545 770,430 C 1030,330 1200,372 1440,250"
+        fill="none" stroke="url(#reuna)" stroke-width="2.5"/>
+  <path d="M0,470 C 260,400 430,560 720,470 C 980,388 1160,430 1440,320"
+        fill="none" stroke="url(#reuna)" stroke-width="1" stroke-opacity="0.5"/>
+</svg>
