@@ -435,6 +435,246 @@ window.KYSYMYKSET = [
     tarkennus: "Suomen korkein kohta (1 324 m) on Haltin luoteisrinteellä. Haltin varsinainen huippu (1 365 m) on Norjan puolella rajaa.",
     lahde: "Wikipedia: Halti",
     lahdeUrl: "https://fi.wikipedia.org/wiki/Halti"
+  },
+
+  /* ---------- Musa- ja vuosi 2026 -visa ---------- */
+
+  {
+    id: "nvidia-toimitusjohtaja",
+    aihe: "Teknologia",
+    tyyppi: "avoin",
+    kysymys: "Mikä on NVIDIAn toimitusjohtajan nimi?",
+    vastaus: "Jensen Huang",
+    tarkennus: "Jensen Huang perusti NVIDIAn vuonna 1993 ja on johtanut sitä siitä asti.",
+    lahde: "Wikipedia: Jensen Huang",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Jensen_Huang"
+  },
+  {
+    id: "gpt-lyhenne",
+    aihe: "Teknologia",
+    tyyppi: "monivalinta",
+    kysymys: "Mitä ChatGPT:n GPT tarkoittaa?",
+    vaihtoehdot: [
+      "General Problem Terminator",
+      "Generative Pre-trained Transformer",
+      "Google Powered Technology",
+      "Great Personal Therapist"
+    ],
+    oikea: 1,
+    tarkennus: "Generative Pre-trained Transformer – OpenAI:n kielimallien arkkitehtuuri.",
+    lahde: "Wikipedia: Generative pre-trained transformer",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer"
+  },
+  {
+    id: "mm-2026-jalkapallo",
+    aihe: "Urheilu",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä maa voitti jalkapallon MM-kisat 2026?",
+    vaihtoehdot: ["Argentiina", "Espanja", "Brasilia", "Suomi, vihdoinkin!"],
+    oikea: 1,
+    tarkennus: "Espanja voitti finaalissa Argentiinan 1–0 jatkoajalla (Ferran Torres, 106. min) 19.7.2026 New Jerseyssä.",
+    lahde: "FIFA: Spain crowned World Cup 2026 champions",
+    lahdeUrl: "https://inside.fifa.com/en/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey"
+  },
+  {
+    id: "leijonat-mm-kullat",
+    aihe: "Urheilu",
+    tyyppi: "monivalinta",
+    kysymys: "Montako kertaa Suomi on voittanut miesten jääkiekon MM-kultaa (vuoteen 2026 mennessä)?",
+    vaihtoehdot: ["3", "4", "5", "6"],
+    oikea: 2,
+    tarkennus: "Kultaa on tullut vuosina 1995, 2011, 2019, 2022 ja 2026.",
+    lahde: "Wikipedia: Jääkiekon maailmanmestaruuskilpailut",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/J%C3%A4%C3%A4kiekon_maailmanmestaruuskilpailut"
+  },
+  {
+    id: "oscar-elokuva-2026",
+    aihe: "Elokuvat",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä elokuva voitti parhaan elokuvan Oscarin vuonna 2026?",
+    vaihtoehdot: ["Sinners", "One Battle After Another", "Barbie 2", "Mission Impossible: Vielä kerran"],
+    oikea: 1,
+    tarkennus: "98. Oscar-gaala järjestettiin 15.3.2026. Paul Thomas Anderson voitti samalla parhaan ohjaajan palkinnon.",
+    lahde: "NPR: Oscar-voittajat 2026",
+    lahdeUrl: "https://www.npr.org/nx-s1-5739287"
+  },
+  {
+    id: "oscar-animaatio-2026",
+    aihe: "Elokuvat",
+    tyyppi: "monivalinta",
+    kysymys: "Mikä elokuva voitti parhaan animaatioelokuvan Oscarin vuonna 2026?",
+    vaihtoehdot: ["Zootopia 2", "KPop Demon Hunters", "Inside Out 3", "Shrek 5"],
+    oikea: 1,
+    lahde: "NPR: Oscar-voittajat 2026",
+    lahdeUrl: "https://www.npr.org/nx-s1-5739287"
+  },
+  {
+    id: "superbowl-2026",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka oli vuoden 2026 Super Bowlin puoliaikashow'n pääesiintyjä?",
+    vaihtoehdot: ["Taylor Swift", "Bad Bunny", "Beyoncé", "Pitbull, koska Mr. Worldwide on kaikkialla"],
+    oikea: 1,
+    lahde: "Wikipedia: Super Bowl LX halftime show",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Super_Bowl_LX_halftime_show"
+  },
+  {
+    id: "pitbull-helsinki",
+    aihe: "Musiikki",
+    tyyppi: "avoin",
+    kysymys: "Kuka esiintyi Helsingin Veikkaus Arenalla joulukuun alussa 2026, ja tunnetaan myös nimellä Mr. Worldwide?",
+    vastaus: "Pitbull",
+    tarkennus: "Pitbullin \"I'm Back!\" -kiertue pysähtyi Helsingissä 7.–8.12.2026.",
+    lahde: "MyHelsinki: Pitbull",
+    lahdeUrl: "https://www.myhelsinki.fi/fi/events/pitbull-2/"
+  },
+  {
+    id: "spotify-maailma-2026",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka oli Spotifyn maailmanlaajuisesti kuunnelluin artisti vuonna 2026?",
+    vaihtoehdot: ["Taylor Swift", "The Weeknd", "Bad Bunny", "Drake"],
+    oikea: 2,
+    tarkennus: "Bad Bunny oli Spotifyn kuunnelluin artisti ennätykselliset viidennen kerran, yli 19,5 miljardilla striimillä.",
+    lahde: "Music Business Worldwide: Spotify Wrapped 2026",
+    lahdeUrl: "https://www.musicbusinessworldwide.com/spotify-wrapped-2026-bad-bunny-is-the-platforms-most-streamed-artist-globally-for-a-record-fifth-time-with-over-19-5bn-streams/"
+  },
+  {
+    id: "spotify-suomi-2026",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka oli Spotifyn mukaan Suomen kuunnelluin suomalainen artisti vuonna 2026?",
+    vaihtoehdot: ["Cheek", "Käärijä", "Isac Elliot", "Haloo Helsinki"],
+    oikea: 2,
+    tarkennus: "Isac Elliotin \"Ai että\" oli myös kuunnelluin suomalainen yksittäinen kappale; kakkosena oli Euroviisu-kappale \"Liekinheitin\".",
+    lahde: "Verkkouutiset: Tässä ovat Suomen kuunnelluimmat artistit",
+    lahdeUrl: "https://verkkouutiset.fi/a/tassa-ovat-suomen-kuunnelluimmat-artistit"
+  },
+  {
+    id: "euroviisut-suomi-2026",
+    aihe: "Euroviisut",
+    tyyppi: "monivalinta",
+    kysymys: "Millä kappaleella Linda Lampenius ja Pete Parkkonen edustivat Suomea Euroviisuissa 2026?",
+    vaihtoehdot: ["Tulipalo", "Liekinheitin", "Cha Cha Cha 2.0", "Sydänkohtaus"],
+    oikea: 1,
+    lahde: "Eurovision.com: Linda Lampenius x Pete Parkkonen",
+    lahdeUrl: "https://www.eurovision.com/eurovision-song-contest/vienna-2026/participants/linda-lampenius-x-pete-parkkonen/"
+  },
+  {
+    id: "euroviisut-voittaja-2026",
+    aihe: "Euroviisut",
+    tyyppi: "avoin",
+    kysymys: "Mikä maa voitti Euroviisut 2026 Wienissä?",
+    vastaus: "Bulgaria",
+    tarkennus: "Bulgarian ensimmäinen Euroviisu-voitto, 516 pistettä. Toisena Israel ja kolmantena Romania.",
+    lahde: "RTÉ: Bulgaria wins Eurovision in Vienna",
+    lahdeUrl: "https://www.rte.ie/entertainment/2026/0516/1573733-bulgaria-wins-eurovision-song-contest-in-vienna/"
+  },
+  {
+    id: "euroviisut-voittajakappale-2026",
+    aihe: "Euroviisut",
+    tyyppi: "avoin",
+    kysymys: "Bonus: Mikä oli Euroviisut 2026 voittaneen kappaleen ja artistin nimi?",
+    vastaus: "Dara – Bangaranga",
+    bonus: true,
+    lahde: "NPR: Eurovision winner Dara, Bangaranga",
+    lahdeUrl: "https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria"
+  },
+  {
+    id: "lordi-voitto",
+    aihe: "Euroviisut",
+    tyyppi: "monivalinta",
+    kysymys: "Minä vuonna Lordi voitti Euroviisut kappaleella Hard Rock Hallelujah?",
+    vaihtoehdot: ["2004", "2006", "2008", "2010"],
+    oikea: 1,
+    tarkennus: "Voitto tuli Ateenassa 2006 – Suomen ensimmäinen Euroviisu-voitto.",
+    lahde: "Wikipedia: Lordi",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Lordi"
+  },
+  {
+    id: "euroviisu-voittajat-jarjesta",
+    aihe: "Euroviisut",
+    tyyppi: "jarjesta",
+    kysymys: "Järjestä Euroviisujen voittajamaat vanhimmasta tuoreimpaan.",
+    kohteet: ["Ruotsi (Loreen)", "Suomi (Lordi)", "Sveitsi (Nemo)", "Italia (Måneskin)"],
+    oikea: ["Suomi (Lordi)", "Italia (Måneskin)", "Ruotsi (Loreen)", "Sveitsi (Nemo)"],
+    tarkennus: "Lordi 2006, Måneskin 2021, Loreen 2023, Nemo 2024.",
+    lahde: "Wikipedia: Luettelo Euroviisujen voittajista",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Eurovision_laulukilpailu"
+  },
+  {
+    id: "nobel-rauha-2026",
+    aihe: "Uutiset 2026",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka sai Nobelin rauhanpalkinnon vuonna 2026?",
+    vaihtoehdot: ["Donald Trump", "Elon Musk", "Navi Pillay", "Volodymyr Zelenskyi"],
+    oikea: 2,
+    tarkennus: "Etelä-Afrikkalainen juristi ja entinen YK:n ihmisoikeusvaltuutettu Navi Pillay. Palkinto julkistettiin 9.10.2026.",
+    lahde: "Nobelprize.org: Nobel Peace Prize 2026",
+    lahdeUrl: "https://www.nobelprize.org/prizes/peace/2026/press-release/"
+  },
+  {
+    id: "freddie-oikea-nimi",
+    aihe: "Musiikki",
+    tyyppi: "avoin",
+    kysymys: "Mikä oli Queenin Freddie Mercuryn oikea nimi?",
+    vastaus: "Farrokh Bulsara",
+    lahde: "Wikipedia: Freddie Mercury",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Freddie_Mercury"
+  },
+  {
+    id: "olen-suomalainen-alkupera",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Minkä maalainen on kappaleen \"Olen suomalainen\" alkuperäinen versio?",
+    vaihtoehdot: ["Ruotsi", "Italia", "Saksa", "Espanja"],
+    oikea: 1,
+    tarkennus: "Kari Tapion klassikko on suomennos Toto Cutugnon kappaleesta \"L'Italiano\". Suomenkieliset sanat on tehnyt Raul Reiman.",
+    lahde: "Wikipedia: Olen suomalainen (kappale)",
+    lahdeUrl: "https://fi.wikipedia.org/wiki/Olen_suomalainen_(kappale)"
+  },
+  {
+    id: "haloo-helsinki-jasenet",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Montako jäsentä on Haloo Helsinki! -yhtyeessä?",
+    vaihtoehdot: ["3", "4", "5", "6"],
+    oikea: 1,
+    tarkennus: "Elli Haloo (laulu, basso), Jere Marttila (kitara), Leo Hakanen (kitara) ja Jukka Soldan (rummut).",
+    lahde: "Wikipedia: Haloo Helsinki!",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Haloo_Helsinki!"
+  },
+  {
+    id: "dolly-i-will-always-love-you",
+    aihe: "Musiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Kuka levytti ensimmäisenä kappaleen \"I Will Always Love You\" (1973), jonka Whitney Houston teki maailmanmaineeseen 1992?",
+    vaihtoehdot: ["Dolly Parton", "Celine Dion", "Tina Turner", "Barbra Streisand"],
+    oikea: 0,
+    tarkennus: "Dolly Parton sävelsi ja levytti kappaleen itse.",
+    lahde: "Wikipedia: I Will Always Love You",
+    lahdeUrl: "https://en.wikipedia.org/wiki/I_Will_Always_Love_You"
+  },
+  {
+    id: "mariah-julkaisuvuosi",
+    aihe: "Joulumusiikki",
+    tyyppi: "monivalinta",
+    kysymys: "Minä vuonna Mariah Careyn joulusuosikki \"All I Want for Christmas Is You\" julkaistiin?",
+    vaihtoehdot: ["1984", "1994", "2004", "2014"],
+    oikea: 1,
+    tarkennus: "Kappale julkaistiin vuonna 1994 Merry Christmas -albumilta. Listaykköseksi se nousi vasta joulukuussa 2019.",
+    lahde: "Wikipedia: All I Want for Christmas Is You",
+    lahdeUrl: "https://en.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You"
+  },
+  {
+    id: "last-christmas-sanat",
+    aihe: "Joulumusiikki",
+    tyyppi: "avoin",
+    kysymys: "Täydennä Wham!:n sanat: \"Last Christmas, I gave you my ___, but the very next day you gave it away.\"",
+    vastaus: "heart",
+    tarkennus: "Wham! – Last Christmas (1984).",
+    lahde: "Wikipedia: Last Christmas",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Last_Christmas"
   }
 ];
 
@@ -478,6 +718,35 @@ window.PELIT = [
       "eu-korkein-vuori",
       "eu-suurin-kaupunki",
       "suomen-korkein-tunturi"
+    ]
+  },
+  {
+    id: "musavisa2026",
+    nimi: "Musa- ja vuosi 2026 -visa",
+    kuvaus: "Euroviisuja, joulumusiikkia, suomipoppia ja kaikki, mitä vuonna 2026 tapahtui.",
+    kysymykset: [
+      "nvidia-toimitusjohtaja",
+      "gpt-lyhenne",
+      "mm-2026-jalkapallo",
+      "leijonat-mm-kullat",
+      "oscar-elokuva-2026",
+      "oscar-animaatio-2026",
+      "superbowl-2026",
+      "pitbull-helsinki",
+      "spotify-maailma-2026",
+      "spotify-suomi-2026",
+      "euroviisut-suomi-2026",
+      "euroviisut-voittaja-2026",
+      "euroviisut-voittajakappale-2026",
+      "lordi-voitto",
+      "euroviisu-voittajat-jarjesta",
+      "nobel-rauha-2026",
+      "freddie-oikea-nimi",
+      "olen-suomalainen-alkupera",
+      "haloo-helsinki-jasenet",
+      "dolly-i-will-always-love-you",
+      "mariah-julkaisuvuosi",
+      "last-christmas-sanat"
     ]
   },
   {
