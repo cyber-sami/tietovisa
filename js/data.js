@@ -442,14 +442,14 @@ window.KYSYMYKSET = [
   /* ---------- Musa- ja vuosi 2026 -visa ---------- */
 
   {
-    id: "nvidia-toimitusjohtaja",
+    id: "nvidia-perustaja",
     aihe: "Teknologia",
     tyyppi: "avoin",
-    kysymys: "Mikä on NVIDIAn toimitusjohtajan nimi?",
-    vastaus: "Jensen Huang",
-    tarkennus: "Jensen Huang perusti NVIDIAn vuonna 1993 ja on johtanut sitä siitä asti.",
-    lahde: "Wikipedia: Jensen Huang",
-    lahdeUrl: "https://en.wikipedia.org/wiki/Jensen_Huang"
+    kysymys: "Kuka perusti NVIDIAn? Bonuspiste, jos tiedät myös perustamisvuoden. (Perustajia oli kolme – yksi nimi riittää.)",
+    vastaus: "Jensen Huang – bonus: 1993",
+    tarkennus: "Perustajat olivat Jensen Huang, Chris Malachowsky ja Curtis Priem. Kolmikko perusti yhtiön vuonna 1993 kalifornialaisessa Denny'sin ravintolassa.",
+    lahde: "Wikipedia: Nvidia",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Nvidia"
   },
   {
     id: "gpt-lyhenne",
@@ -566,21 +566,11 @@ window.KYSYMYKSET = [
     id: "euroviisut-voittaja-2026",
     aihe: "Euroviisut",
     tyyppi: "avoin",
-    kysymys: "Mikä maa voitti Euroviisut 2026 Wienissä?",
-    vastaus: "Bulgaria",
+    kysymys: "Mikä maa voitti Euroviisut 2026 Wienissä? Bonuspiste, jos tiedät myös kappaleen ja artistin.",
+    vastaus: "Bulgaria – bonus: Dara, \"Bangaranga\"",
     tarkennus: "Bulgarian ensimmäinen Euroviisu-voitto, 516 pistettä. Toisena Israel ja kolmantena Romania.",
     lahde: "RTÉ: Bulgaria wins Eurovision in Vienna",
     lahdeUrl: "https://www.rte.ie/entertainment/2026/0516/1573733-bulgaria-wins-eurovision-song-contest-in-vienna/"
-  },
-  {
-    id: "euroviisut-voittajakappale-2026",
-    aihe: "Euroviisut",
-    tyyppi: "avoin",
-    kysymys: "Bonus: Mikä oli Euroviisut 2026 voittaneen kappaleen ja artistin nimi?",
-    vastaus: "Dara – Bangaranga",
-    bonus: true,
-    lahde: "NPR: Eurovision winner Dara, Bangaranga",
-    lahdeUrl: "https://www.npr.org/2026/05/16/nx-s1-5824393/eurovision-winner-dara-bangaranga-bulgaria-vienna-austria"
   },
   {
     id: "lordi-voitto",
@@ -768,6 +758,44 @@ window.KYSYMYKSET = [
     tarkennus: "Jensen Huang erosi toimitusjohtajan tehtävästä (ilmoitus 12.11.2026), ja talousjohtaja Colette Kress nimitettiin väliaikaiseksi toimitusjohtajaksi. Harvey C. Jones nimitettiin yhtiön ensimmäiseksi hallituksen puheenjohtajaksi. Huang palasi toimitusjohtajaksi 23.11.2026, 11 päivää eronsa jälkeen.",
     lahde: "NVIDIA Newsroom: NVIDIA Announces CEO Transition",
     lahdeUrl: "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+  },
+  {
+    id: "joulukinkku-kilot",
+    aihe: "Joulu",
+    tyyppi: "monivalinta",
+    kysymys: "Noin kuinka paljon kinkkua suomalaiset syövät yhteensä joka joulu?",
+    vaihtoehdot: ["Noin 500 000 kiloa", "Noin 2 miljoonaa kiloa", "Noin 6 miljoonaa kiloa", "Noin 20 miljoonaa kiloa"],
+    oikea: 2,
+    tarkennus: "Arviot vaihtelevat lähteittäin ja vuosittain 5–7 miljoonan kilon välillä. Suosituin on 3–5-kiloinen luuton juhlakinkku.",
+    lahde: "Tilastokeskus: Joulun luvut",
+    lahdeUrl: "https://stat.fi/fi/uutinen/14-miljoonaa-aitoa-kuusta-ja-yli-viisi-miljoonaa-kinkkua-tutustu-joulun-lukuihin"
+  },
+  {
+    id: "joulupukkirallii",
+    aihe: "Sijoittaminen",
+    tyyppi: "monivalinta",
+    kysymys: "Mitä sijoittajat tarkoittavat \"joulupukkirallilla\" (Santa Claus rally)?",
+    vaihtoehdot: [
+      "Osakekurssien tyypillistä nousua joulun ja uudenvuoden tienoilla",
+      "Pörssin sulkemista koko joulukuun ajaksi",
+      "Yhtiöiden joululahjaksi jakamia ylimääräisiä osinkoja",
+      "Osakekurssien romahdusta tapaninpäivänä"
+    ],
+    oikea: 0,
+    tarkennus: "Termin otti käyttöön Stock Trader's Almanacin Yale Hirsch vuonna 1972. Ilmiö tarkoittaa vuoden viimeisten viiden ja uuden vuoden kahden ensimmäisen pörssipäivän tyypillistä nousua: S&P 500 on historiallisesti noussut tällä jaksolla keskimäärin 1,3–1,5 %, noin 78 % vuosista. Kaikki tutkimukset eivät kuitenkaan tue ilmiön olemassaoloa.",
+    lahde: "Wikipedia: Santa Claus rally",
+    lahdeUrl: "https://en.wikipedia.org/wiki/Santa_Claus_rally"
+  },
+  {
+    id: "jouluvalot-marraskuussa",
+    aihe: "Joulu",
+    tyyppi: "monivalinta",
+    kysymys: "Kuinka suuri osa suomalaisista hyväksyy jouluvalot jo marraskuussa?",
+    vaihtoehdot: ["Noin 15 %", "Noin 30 %", "Noin puolet", "Lähes kaikki"],
+    oikea: 2,
+    tarkennus: "HK Foodsin syyskuussa 2026 teettämässä kyselyssä (tuhat vastaajaa) 54 prosenttia hyväksyi jouluvalot jo marraskuussa. Jouluruoan hyväksyi marraskuuhun vain 8 prosenttia.",
+    lahde: "Verkkouutiset: Kinkku pitää pintansa (5.11.2026)",
+    lahdeUrl: "https://verkkouutiset.fi/a/kinkku-pitaa-pintansa-naita-ruokia-suomalaiset-haluavat-joulupoytaan"
   }
 ];
 
@@ -819,36 +847,36 @@ window.PELIT = [
     nimi: "Musa- ja vuosi 2026 -visa",
     kuvaus: "Euroviisuja, joulumusiikkia, suomipoppia ja kaikki, mitä vuonna 2026 tapahtui.",
     kysymykset: [
-      "nvidia-toimitusjohtaja",
-      "gpt-lyhenne",
-      "mm-2026-jalkapallo",
-      "leijonat-mm-kullat",
-      "oscar-elokuva-2026",
-      "oscar-animaatio-2026",
-      "superbowl-2026",
-      "pitbull-helsinki",
+      "joulukinkku-kilot",
       "spotify-maailma-2026",
-      "spotify-suomi-2026",
-      "euroviisut-suomi-2026",
+      "pitbull-helsinki",
+      "mm-2026-jalkapallo",
+      "dollyn-kummityttona",
+      "oscar-animaatio-2026",
+      "dolly-i-will-always-love-you",
+      "joulupukin-koti",
+      "jouluvalot-marraskuussa",
+      "spacex-listautuminen",
+      "oscar-elokuva-2026",
       "euroviisut-voittaja-2026",
-      "euroviisut-voittajakappale-2026",
-      "lordi-voitto",
-      "euroviisu-voittajat-jarjesta",
+      "gpt-lyhenne",
+      "spotify-suomi-2026",
+      "nvidia-perustaja",
+      "dolly-vai-mariah-levymyynti",
       "nobel-rauha-2026",
       "freddie-oikea-nimi",
-      "olen-suomalainen-alkupera",
-      "haloo-helsinki-jasenet",
-      "dolly-i-will-always-love-you",
-      "mariah-julkaisuvuosi",
-      "last-christmas-sanat",
-      "last-christmas-julkaisuvuosi",
-      "joulupukin-koti",
-      "dolly-vai-mariah-levymyynti",
       "striimatuin-joululaulu",
-      "dollyn-kummityttona",
+      "joulupukkirallii",
+      "haloo-helsinki-jasenet",
+      "last-christmas-julkaisuvuosi",
+      "mariah-julkaisuvuosi",
+      "superbowl-2026",
+      "nvidia-puheenjohtaja",
+      "last-christmas-sanat",
       "brent-hinta-2026",
-      "spacex-listautuminen",
-      "nvidia-puheenjohtaja"
+      "olen-suomalainen-alkupera",
+      "euroviisut-suomi-2026",
+      "leijonat-mm-kullat"
     ]
   },
   {
