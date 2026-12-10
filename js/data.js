@@ -549,8 +549,8 @@ window.KYSYMYKSET = [
     vaihtoehdot: ["Cheek", "Käärijä", "Isac Elliot", "Haloo Helsinki"],
     oikea: 2,
     tarkennus: "Isac Elliotin \"Ai että\" oli myös kuunnelluin suomalainen yksittäinen kappale; kakkosena oli Euroviisu-kappale \"Liekinheitin\".",
-    lahde: "Verkkouutiset: Tässä ovat Suomen kuunnelluimmat artistit",
-    lahdeUrl: "https://verkkouutiset.fi/a/tassa-ovat-suomen-kuunnelluimmat-artistit"
+    lahde: "Yle: Spotify julkisti vuoden kuunnelluimmat Suomessa",
+    lahdeUrl: "https://yle.fi/a/74-20260174"
   },
   {
     id: "euroviisut-suomi-2026",
@@ -643,7 +643,7 @@ window.KYSYMYKSET = [
     kysymys: "Kuka levytti ensimmäisenä kappaleen \"I Will Always Love You\" (1973), jonka Whitney Houston teki maailmanmaineeseen 1992?",
     vaihtoehdot: ["Dolly Parton", "Celine Dion", "Tina Turner", "Barbra Streisand"],
     oikea: 0,
-    tarkennus: "Dolly Parton sävelsi ja levytti kappaleen itse.",
+    tarkennus: "Dolly Parton (1946–2026) sävelsi ja levytti kappaleen itse.",
     lahde: "Wikipedia: I Will Always Love You",
     lahdeUrl: "https://en.wikipedia.org/wiki/I_Will_Always_Love_You"
   },
@@ -713,20 +713,20 @@ window.KYSYMYKSET = [
       "Jingle Bell Rock (Bobby Helms)"
     ],
     oikea: 1,
-    tarkennus: "Mariah Careyn kappale on Spotifyn striimatuin joululaulu; Wham!:n Last Christmas on yleensä kakkosena. Järjestys perustuu striimimääriin, ei esim. radiosoittoihin.",
-    lahde: "CBS News: Spotify reveals most-streamed holiday songs",
-    lahdeUrl: "https://www.cbsnews.com/news/mariah-carey-spotify-reveals-most-streamed-holiday-songs"
+    tarkennus: "Mariah Careyn kappale on Spotifyn striimatuin joululaulu (noin 2,6 miljardia striimiä marraskuussa 2026); Wham!:n Last Christmas on kakkosena (noin 2,3 miljardia). Järjestys perustuu striimimääriin, ei esim. radiosoittoihin.",
+    lahde: "Wisevoter: Mariah Carey Tops Spotify's Christmas Song Chart (29.11.2026)",
+    lahdeUrl: "https://wisevoter.com/world/2026/11/29/mariah-carey-spotify-christmas-songs-study"
   },
   {
     id: "dollyn-kummityttona",
     aihe: "Musiikki",
     tyyppi: "monivalinta",
-    kysymys: "Kuka popartisti on Dolly Partonin kummityttö?",
+    kysymys: "Kuka popartisti on countrylegenda Dolly Partonin kummityttö?",
     vaihtoehdot: ["Taylor Swift", "Miley Cyrus", "Selena Gomez", "Billie Eilish"],
     oikea: 1,
-    tarkennus: "Dolly Parton on Miley Cyrusin kummitäti. Cyrusin isä Billy Ray Cyrus ja Parton tunsivat toisensa jo ennen Hannah Montana -sarjaa, jossa Parton esiintyi vierailijana.",
-    lahde: "Wikipedia: Miley Cyrus",
-    lahdeUrl: "https://en.wikipedia.org/wiki/Miley_Cyrus"
+    tarkennus: "Dolly Parton (1946–2026) oli Miley Cyrusin kummitäti. Cyrusin isä Billy Ray Cyrus ja Parton tunsivat toisensa jo ennen Hannah Montana -sarjaa, jossa Parton esiintyi vierailijana.",
+    lahde: "Biography: Miley Cyrus ja Dolly Parton",
+    lahdeUrl: "https://www.biography.com/musicians/miley-cyrus-dolly-parton-relationship"
   },
   {
     id: "brent-hinta-2026",
@@ -735,19 +735,19 @@ window.KYSYMYKSET = [
     kysymys: "Kuinka paljon raakaöljyn (Brent) hinta on noussut vuoden 2026 alusta?",
     vaihtoehdot: ["Noin 10 %", "Noin 25 %", "Noin 50 %", "Noin 100 %"],
     oikea: 2,
-    tarkennus: "Brent maksoi vuoden alussa noin 61 dollaria tynnyriltä ja joulukuun alussa noin 90 dollaria, eli nousua on noin 50 %. Hinta elää päivittäin, joten luku on suuntaa-antava.",
+    tarkennus: "Brent maksoi vuoden alussa noin 61 dollaria tynnyriltä ja 9.–10.12.2026 noin 90 dollaria, eli nousua on noin 48–50 %. Hinta elää päivittäin, joten luku on suuntaa-antava.",
     lahde: "World Oil Monitor: Brent Crude Oil Price",
     lahdeUrl: "https://worldoilmonitor.com/brent"
   },
   {
-    id: "spacex-listautuminen",
+    id: "suurin-listautuminen-2026",
     aihe: "Talous",
     tyyppi: "avoin",
     kysymys: "Mikä yhtiö teki vuonna 2026 historian suurimman pörssilistautumisen?",
-    vastaus: "SpaceX",
-    tarkennus: "SpaceX listautui Nasdaqiin 12.6.2026 ja keräsi noin 75 miljardia dollaria. Yhtiön arvo oli listautumishinnalla noin 1,77 biljoonaa dollaria, ja ensimmäisen kauppapäivän päätteeksi yli 2 biljoonaa.",
-    lahde: "CBS News: SpaceX stock soars on first day of trading",
-    lahdeUrl: "https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/"
+    vastaus: "Anthropic",
+    tarkennus: "Anthropic listautui Nasdaqiin 19.11.2026 hintaan 83 dollaria osakkeelta ja keräsi noin 81,3 miljardia dollaria. Se ohitti SpaceXin (listautui 12.6.2026, noin 75 miljardia, lisäosakkeineen noin 85,7 miljardia). Luvut vaihtelevat lähteittäin sen mukaan, lasketaanko lisäosakkeet mukaan.",
+    lahde: "CNBC: Anthropic IPO raises over $81 billion, topping SpaceX",
+    lahdeUrl: "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
   },
   {
     id: "nvidia-puheenjohtaja",
@@ -856,7 +856,7 @@ window.PELIT = [
       "dolly-i-will-always-love-you",
       "joulupukin-koti",
       "jouluvalot-marraskuussa",
-      "spacex-listautuminen",
+      "suurin-listautuminen-2026",
       "oscar-elokuva-2026",
       "euroviisut-voittaja-2026",
       "gpt-lyhenne",
